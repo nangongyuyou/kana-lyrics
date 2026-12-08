@@ -1,11 +1,11 @@
 <div align="center">
 
-# 🌸 五十音 · 歌词记忆（Kana Lyrics v3.7.3）
+# 🌸 五十音 · 歌词记忆（Kana Lyrics v3.7.4）
 
 **从五十音一路学到新标日 9,117 词与 1,762 常用汉字 · 100% 离线 · Android & iOS 双端加密正式版**
 
-[![Version](https://img.shields.io/badge/Version-v3.7.3-E8674A?style=flat-square)](https://github.com/nangongyuyou/kana-lyrics/releases/tag/v3.7.3)
-[![Platform](https://img.shields.io/badge/Platform-Android%20%7C%20iOS%20(IPA)-1F8A7A?style=flat-square)](https://github.com/nangongyuyou/kana-lyrics/releases/tag/v3.7.3)
+[![Version](https://img.shields.io/badge/Version-v3.7.4-E8674A?style=flat-square)](https://github.com/nangongyuyou/kana-lyrics/releases/tag/v3.7.4)
+[![Platform](https://img.shields.io/badge/Platform-Android%20%7C%20iOS%20(IPA)-1F8A7A?style=flat-square)](https://github.com/nangongyuyou/kana-lyrics/releases/tag/v3.7.4)
 [![Algorithm](https://img.shields.io/badge/Memory-Multi--Layer%20FSRS--5-C88A20?style=flat-square)](#核心记忆引擎多层-fsrs-5)
 [![Offline](https://img.shields.io/badge/Audio-22%2C874%20Offline%20Clips-4A7C59?style=flat-square)](#五大核心模块)
 
@@ -21,7 +21,7 @@
 
 市面上大多数日语入门工具要么只教五十音、学完就断层；要么背词机械死记、脱离真实语音与声调；要么必须联网订阅、充斥广告与打卡焦虑。
 
-**五十音 · 歌词记忆 v3.7.3** 是一套完全离线、单机零广告的日语基础全链路训练工作室：
+**五十音 · 歌词记忆 v3.7.4** 是一套完全离线、单机零广告的日语基础全链路训练工作室：
 - **多层嵌套 FSRS-5 记忆引擎**，贯穿「五十音假名 → 纯假名词语境练手 → 新标日 9,117 词 → 1,762 常用汉字」四条协同轨道；
 - **22,874 条全量离线语音**（新标日 **9,117 / 9,117（100%）** 整词真人原声 + **2,395** 条汉字音训真人读音 + **24** 条外来音单音/例词真人录音 + 歌词逐字原声）；
 - **权威离线辞典与手绘插画**：五库联合 **8,003** 条整词声调、**6,669** 条搭配、**6,796** 条例句、**309** 条明鏡用法注意、**179** 张直配《絵でわかる》手绘教学插画，**1,762 个汉字 100% 简体中文精释（0 英文回退、0 乱码部首）**；
@@ -29,14 +29,14 @@
 
 ---
 
-## 📦 v3.7.3 双端下载（加密正式版）
+## 📦 v3.7.4 双端下载（加密正式版）
 
-> 前往 [**v3.7.3 Release 发布页**](https://github.com/nangongyuyou/kana-lyrics/releases/tag/v3.7.3) 获取 Android 与 iOS 双端加密正式安装包：
+> 前往 [**v3.7.4 Release 发布页**](https://github.com/nangongyuyou/kana-lyrics/releases/tag/v3.7.4) 获取 Android 与 iOS 双端加密正式安装包：
 
 | 平台与版本 | 文件名 | 体积 | 特性说明 |
 | :--- | :--- | :---: | :--- |
-| **Android 加密正式版** | [`KanaLyrics-3.7.3-release.apk`](https://github.com/nangongyuyou/kana-lyrics/releases/download/v3.7.3/KanaLyrics-3.7.3-release.apk) | **94.1 MB** | 内置 22,874 条高保真 Opus 离线语音、179 张手绘 WebP 教学插画与全量离线词库；核心资产 AES-256-GCM 内存解密 + 原子存档回滚保护 + 智能直连/国内镜像检查更新，支持直接覆盖升级保留进度 |
-| **iOS 加密未签名自签版** | [`KanaLyrics-3.7.3-unsigned.ipa`](https://github.com/nangongyuyou/kana-lyrics/releases/download/v3.7.3/KanaLyrics-3.7.3-unsigned.ipa) | **208.8 MB** | 原生 Swift `WKWebView` 容器、内置 22,874 条 AAC `.m4a` 全版本兼容语音与 179 张教学插画；AES-256-GCM 内存解密、静音键播音、存档直通「文件」App、智能检查更新直达 Safari 下载 |
+| **Android 加密正式版** | [`KanaLyrics-3.7.4-release.apk`](https://github.com/nangongyuyou/kana-lyrics/releases/download/v3.7.4/KanaLyrics-3.7.4-release.apk) | **94.1 MB** | 内置 22,874 条高保真 Opus 离线语音、179 张手绘 WebP 教学插画与 104 课全量离线辞典；核心资产与收款码全量 AES-256-GCM 内存解密 + 原子存档回滚保护 + 智能直连/国内镜像检查更新，支持直接覆盖升级保留进度 |
+| **iOS 加密未签名自签版** | [`KanaLyrics-3.7.4-unsigned.ipa`](https://github.com/nangongyuyou/kana-lyrics/releases/download/v3.7.4/KanaLyrics-3.7.4-unsigned.ipa) | **209.0 MB** | 原生 Swift `WKWebView` 容器、内置 22,874 条 AAC `.m4a` 全版本兼容语音、179 张教学插画与 104 课全量离线辞典；AES-256-GCM 内存解密、静音键播音、存档直通「文件」App、智能检查更新直达 Safari 下载 |
 
 <details>
 <summary>📱 <b>iOS 未签名 .ipa 自签安装方式（点击展开）</b></summary>
@@ -49,7 +49,7 @@
 
 ---
 
-## 🎯 五大核心模块与 v3.7.3 重点升级
+## 🎯 五大核心模块与 v3.7.4 重点升级
 
 <div align="center">
 <img src="screenshots/v371-feature-banner.png" alt="满屏大字反馈、日简旧三形汉字详卡、手绘教学插画与平片同源统计" width="100%">
@@ -97,7 +97,9 @@
 - **三维物理参数 + 题数/时间混合刻度**：为每个假名、单词、汉字维护独立的稳定性 $S$、难度 $D$ 与实时回忆概率 $R$；练得多按题数推进，休息时按自然天数衰减。
 - **阶梯防悬崖退级 & 滞回积压闸门**：成熟记忆偶发失误先给宽限复验，绝不一次笔误断崖式打回重学；积压清仓采用防抖滞回带，兼顾新学节奏与复习负荷。
 - **Android 原生原子存档保护**：写入采用临时文件同步落盘 + 失败保留 `.bak` 自动回滚机制，配合切后台实时落盘与本地定期备份，确保长期学习记录零丢失。
-- **全量回归护航**：本地 175 项算法与 UI 不变量测试（覆盖冷启动、平片互转归属、读写解耦、手写毕业、跨阶段衔接与三档熟练度边界）+ 19 项变异测试 + 30 轮模糊测试 + 2,984 题长跑仿真全部通过。
+- **单词页与 104 课离线辞书全面重构**：主页直显「上次学习」续学卡片与折叠书册/范围面板；课内单词卡升级为左半进辞典、右半点读的双色大字分割卡（汉字逐字精准假名对齐）；顶部置顶 **104 / 104 课全覆盖**教材总结卡，统一词典详情页采用超大主词/中文 + 右侧声调/无声化/频次信息卡 + 整卡点击播音；快刷「单词 → 读音」翻面自动播放发音。
+- **假名页纯假名单词独立轮换机制**：假名拼填与假名单词默写独立维持 3～5 词活跃池交替出题，连续答对 3 次立即毕业换新词，前 3 次任错 1 次自动延长至总计 6 次巩固，全部通关后自动乱序循环，与单词模块进度严格零污染隔离。
+- **全量回归护航**：本地 **215 项**核心算法与 UI 不变量测试 + 加密资产防篡改自愈验证全部通过。
 
 ---
 

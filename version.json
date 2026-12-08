@@ -1,21 +1,21 @@
 {
-  "version": "3.7.3",
-  "tag_name": "v3.7.3",
-  "build": 134,
+  "version": "3.7.4",
+  "tag_name": "v3.7.4",
+  "build": 135,
   "notes": [
-    "低正确率自动暂停与恢复迟滞精准重校（分技能独立记分、16/8 题双窗滞回、强连对即时解冻）",
-    "自动学新 / 自动巩固 / 自动恢复闭环平滑衔接（假名错题按题数推进 + 3 题温和恢复缓冲）",
-    "新增启动自动检查更新（仅新版弹窗、可暂不更新或忽略）与设置页「检查更新」按钮",
-    "智能识别海外/代理优先 GitHub 官方直连，国内实时测速择优切换高速镜像节点"
+    "单词页与 104 课离线辞书全面重构：主页直显上次学习续学卡，课内双色 50/50 分割大字卡（左查词典、右播发音），汉字逐字假名精准对齐",
+    "统一词典详情页顶卡重做（超大主词/中文 + 右侧声调/无声化/频次卡 + 整卡点击播音）并补齐 104 / 104 课置顶教材总结卡",
+    "假名页纯假名单词（拼填/默写）升级独立 3～5 词在考池轮换：连对 3 次毕业换新，前 3 次任错 1 次延至总计 6 次巩固，全清后乱序循环且零污染单词进度",
+    "修复快刷单词转读音翻面不自动播音及全局搜词/返回键/重导状态等 6 项细节，并强化加密正式版收款码与核心署名防篡改保护"
   ],
   "assets": {
     "apk": {
-      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v3.7.3/KanaLyrics-3.7.3-release.apk",
-      "size": 98632764
+      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v3.7.4/KanaLyrics-3.7.4-release.apk",
+      "size": 98682223
     },
     "ipa": {
-      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v3.7.3/KanaLyrics-3.7.3-unsigned.ipa",
-      "size": 218931096
+      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v3.7.4/KanaLyrics-3.7.4-unsigned.ipa",
+      "size": 219203206
     }
   },
   "mirrors": [
