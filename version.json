@@ -1,21 +1,23 @@
 {
-  "version": "3.7.4",
-  "tag_name": "v3.7.4",
-  "build": 135,
+  "version": "3.8.0",
+  "tag_name": "v3.8.0",
+  "build": 136,
   "notes": [
-    "单词页与 104 课离线辞书全面重构：主页直显上次学习续学卡，课内双色 50/50 分割大字卡（左查词典、右播发音），汉字逐字假名精准对齐",
-    "统一词典详情页顶卡重做（超大主词/中文 + 右侧声调/无声化/频次卡 + 整卡点击播音）并补齐 104 / 104 课置顶教材总结卡",
-    "假名页纯假名单词（拼填/默写）升级独立 3～5 词在考池轮换：连对 3 次毕业换新，前 3 次任错 1 次延至总计 6 次巩固，全清后乱序循环且零污染单词进度",
-    "修复快刷单词转读音翻面不自动播音及全局搜词/返回键/重导状态等 6 项细节，并强化加密正式版收款码与核心署名防篡改保护"
+    "全新品牌正式更名为「日语魔法使」并换装定制珊瑚橙图标（保留原包名 com.kana.lyrics，覆盖安装 100% 保留学习进度）",
+    "Android 升级为 App 内一站式自动更新：直连/镜像测速下载、实时进度条、SHA-256 与同签名校验、自动拉起安装并在安装完成后自动清理安装包",
+    "首次引导页与设置第一页置顶新增 QQ 交流与反馈群超链接（231071190）及防跳转失败的一键复制群号按钮",
+    "iOS 补齐全部 22,874 条离线真人语音并修复后台存档与回前台重载问题，双端原生稳定性进一步加固"
   ],
   "assets": {
     "apk": {
-      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v3.7.4/KanaLyrics-3.7.4-release.apk",
-      "size": 98682223
+      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v3.8.0/NihongoMage-3.8.0-release.apk",
+      "size": 98772636,
+      "sha256": "2072c27bd1f819b2bb2bcfcfef51c999f587ea80f664e8a3414c60301ae2b3c2"
     },
     "ipa": {
-      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v3.7.4/KanaLyrics-3.7.4-unsigned.ipa",
-      "size": 219203206
+      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v3.8.0/NihongoMage-3.8.0-unsigned.ipa",
+      "size": 220631178,
+      "sha256": "1c1d58d22094971acd12d1933adb3bfb09eac35f4852cbebc065fc5c584688ed"
     }
   },
   "mirrors": [
