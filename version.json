@@ -1,0 +1,29 @@
+{
+  "version": "3.7.3",
+  "tag_name": "v3.7.3",
+  "build": 134,
+  "notes": [
+    "低正确率自动暂停与恢复迟滞精准重校（分技能独立记分、16/8 题双窗滞回、强连对即时解冻）",
+    "自动学新 / 自动巩固 / 自动恢复闭环平滑衔接（假名错题按题数推进 + 3 题温和恢复缓冲）",
+    "新增启动自动检查更新（仅新版弹窗、可暂不更新或忽略）与设置页「检查更新」按钮",
+    "智能识别海外/代理优先 GitHub 官方直连，国内实时测速择优切换高速镜像节点"
+  ],
+  "assets": {
+    "apk": {
+      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v3.7.3/KanaLyrics-3.7.3-release.apk",
+      "size": 98632764
+    },
+    "ipa": {
+      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v3.7.3/KanaLyrics-3.7.3-unsigned.ipa",
+      "size": 218931096
+    }
+  },
+  "mirrors": [
+    "https://ghfast.top/",
+    "https://gh-proxy.org/",
+    "https://gh-proxy.com/",
+    "https://hk.gh-proxy.com/",
+    "https://edgeone.gh-proxy.com/",
+    "https://cdn.gh-proxy.com/"
+  ]
+}
