@@ -1,31 +1,30 @@
 {
-  "version": "3.8.0",
-  "tag_name": "v3.8.0",
-  "build": 136,
-  "notes": [
-    "全新品牌正式更名为「日语魔法使」并换装定制珊瑚橙图标（保留原包名 com.kana.lyrics，覆盖安装 100% 保留学习进度）",
-    "Android 升级为 App 内一站式自动更新：直连/镜像测速下载、实时进度条、SHA-256 与同签名校验、自动拉起安装并在安装完成后自动清理安装包",
-    "首次引导页与设置第一页置顶新增 QQ 交流与反馈群超链接（231071190）及防跳转失败的一键复制群号按钮",
-    "iOS 补齐全部 22,874 条离线真人语音并修复后台存档与回前台重载问题，双端原生稳定性进一步加固"
-  ],
-  "assets": {
-    "apk": {
-      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v3.8.0/NihongoMage-3.8.0-release.apk",
-      "size": 98772636,
-      "sha256": "2072c27bd1f819b2bb2bcfcfef51c999f587ea80f664e8a3414c60301ae2b3c2"
-    },
-    "ipa": {
-      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v3.8.0/NihongoMage-3.8.0-unsigned.ipa",
-      "size": 220631178,
-      "sha256": "1c1d58d22094971acd12d1933adb3bfb09eac35f4852cbebc065fc5c584688ed"
-    }
-  },
-  "mirrors": [
-    "https://ghfast.top/",
-    "https://gh-proxy.org/",
-    "https://gh-proxy.com/",
-    "https://hk.gh-proxy.com/",
-    "https://edgeone.gh-proxy.com/",
-    "https://cdn.gh-proxy.com/"
-  ]
+    "version":  "3.8.1",
+    "tag_name":  "v3.8.1",
+    "build":  137,
+    "notes":  [
+                  "新增双开屏加载主题随机抽卡：每次冷启动独立按 50% / 50% 概率呈现「惠惠（爆裂魔法书·红砂沙漏·逗之助）」或「久远寺有珠（暖象牙纸·月历银怀表·知更鸟罗宾）」8 帧精灵动画",
+                  "「设置 → 常用 → 外观与护眼动效」新增「加载页预览」，可随时分别试看惠惠与久远寺有珠两款开屏动画（试看不影响启动 50/50 随机概率）",
+                  "保留原版珊瑚橙背景与居中坐标并微调进度条间距，老用户直接覆盖安装 100% 保留学习进度与记忆曲线"
+              ],
+    "assets":  {
+                   "apk":  {
+                               "url":  "https://github.com/nangongyuyou/kana-lyrics/releases/download/v3.8.1/NihongoMage-3.8.1-release.apk",
+                               "size":  98973340,
+                               "sha256":  "1844c9598e22cc6e1e04c014a47b6d5edf65d3922bbbcb946604a5208237e5ce"
+                           },
+                   "ipa":  {
+                               "url":  "https://github.com/nangongyuyou/kana-lyrics/releases/download/v3.8.1/NihongoMage-3.8.1-unsigned.ipa",
+                               "size":  220831430,
+                               "sha256":  "b5cf318ff9a63fc9f23bec8e4682c952754c84c7a0de793e93bfca0dcd9a87e1"
+                           }
+               },
+    "mirrors":  [
+                    "https://ghfast.top/",
+                    "https://gh-proxy.org/",
+                    "https://gh-proxy.com/",
+                    "https://hk.gh-proxy.com/",
+                    "https://edgeone.gh-proxy.com/",
+                    "https://cdn.gh-proxy.com/"
+                ]
 }
