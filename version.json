@@ -1,22 +1,22 @@
 {
-  "version": "3.8.5",
-  "tag_name": "v3.8.5",
-  "build": 141,
+  "version": "3.8.6",
+  "tag_name": "v3.8.6",
+  "build": 142,
   "notes": [
-    "优化「仅练自选」课表选词体验与新标日分册完整词表展示，支持更顺手地按课批量挑选自定义练习单词",
-    "延续 v3.8.4 优化后的 2 秒丝滑一镜到底开屏、惠惠 × 久远寺有珠双 8 帧像素动画与总刷题统计、双端主题系统栏细节打磨",
+    "优化五十音新字卡与错题反馈提示，支持小屏与短屏完整展示罗马音及更清晰的短期复练/间隔巩固状态反馈",
+    "补全假名练习新反馈文案的多语言（含韩文）界面支持，并优化打包与测试脚本稳定性",
     "保留原包名 com.kana.lyrics 与相同签名，老用户直接覆盖安装或 App 内一键更新 100% 保留历史学习进度"
   ],
   "assets": {
     "apk": {
-      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v3.8.5/NihongoMage-3.8.5-release.apk",
-      "size": 98977436,
-      "sha256": "52d03d2e48f30c2558e31b7bccfae7a6b1e57f318832e95e99f4e145c62c9326"
+      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v3.8.6/NihongoMage-3.8.6-release.apk",
+      "size": 98981532,
+      "sha256": "78427910410cf33fdab4d8bbadee1501a3075e4a20f37b48e697f915980f6d17"
     },
     "ipa": {
-      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v3.8.5/NihongoMage-3.8.5-unsigned.ipa",
-      "size": 220837627,
-      "sha256": "91ade618345f44614eb86478d3c63682e9eae68ffaef1c552c0481ff1bc3f879"
+      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v3.8.6/NihongoMage-3.8.6-unsigned.ipa",
+      "size": 220838268,
+      "sha256": "52cf101cd55ac599f400f206c07be83bb4341a7667900b5606e69f19147fdd56"
     }
   },
   "mirrors": [
