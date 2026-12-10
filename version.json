@@ -1,22 +1,22 @@
 {
-  "version": "4.1.0",
-  "tag_name": "v4.1.0",
-  "build": 145,
+  "version": "4.1.1",
+  "tag_name": "v4.1.1",
+  "build": 146,
   "notes": [
-    "升级至 v4.1.0：优化双开屏一镜到底动画表现与单词复习交互方向（手动核对、自动判题与长译文音调滚动展示）",
-    "延续小屏/短屏罗马音完整展示与课表自选刷词体验优化",
+    "升级至 v4.1.1：进一步打磨双开屏一镜到底转场衔接与视觉细节，启动过渡更自然顺滑",
+    "延续单词复习方向优化、手动核对、自动判题与长译文音调滚动展示体验",
     "保留原包名 com.kana.lyrics 与相同签名，老用户直接覆盖安装或 App 内一键更新 100% 保留历史学习进度"
   ],
   "assets": {
     "apk": {
-      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.1.0/NihongoMage-4.1.0-release.apk",
+      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.1.1/NihongoMage-4.1.1-release.apk",
       "size": 98981532,
-      "sha256": "8b94eb52bba367b9570cdc22bffb800f6d4ae8ba7494cb59661f23c03bda72cb"
+      "sha256": "c9afd4cb6096fe0d14bb04e8bfecba23c81a205d4a9f1be9a0594bfdfb9668ad"
     },
     "ipa": {
-      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.1.0/NihongoMage-4.1.0-unsigned.ipa",
-      "size": 220841582,
-      "sha256": "c181b47b2d1cb02ef4c83a596bf1926fa669429f69fd32ecd957f2a2613ceaef"
+      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.1.1/NihongoMage-4.1.1-unsigned.ipa",
+      "size": 220841276,
+      "sha256": "d982001b7f201dbe6cd31893380995a0f63ee4f1d048186854c01eb86d4d687c"
     }
   },
   "mirrors": [
