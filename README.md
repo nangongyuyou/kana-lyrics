@@ -2,12 +2,12 @@
 
 <img src="screenshots/app-icon-256.png" alt="日语魔法使图标" width="112">
 
-# 日语魔法使（v4.1.1）
+# 日语魔法使（v4.1.2）
 
 **从五十音一路学到新标日 9,117 词与 1,762 常用汉字 · 100% 离线免费零广告 · Android & iOS 双端正式版**
 
-[![Version](https://img.shields.io/badge/Version-v4.1.1-E8674A?style=flat-square)](https://github.com/nangongyuyou/kana-lyrics/releases/tag/v4.1.1)
-[![Platform](https://img.shields.io/badge/Platform-Android%20%7C%20iOS%20(IPA)-1F8A7A?style=flat-square)](https://github.com/nangongyuyou/kana-lyrics/releases/tag/v4.1.1)
+[![Version](https://img.shields.io/badge/Version-v4.1.2-E8674A?style=flat-square)](https://github.com/nangongyuyou/kana-lyrics/releases/tag/v4.1.2)
+[![Platform](https://img.shields.io/badge/Platform-Android%20%7C%20iOS%20(IPA)-1F8A7A?style=flat-square)](https://github.com/nangongyuyou/kana-lyrics/releases/tag/v4.1.2)
 [![Algorithm](https://img.shields.io/badge/Memory-Multi--Layer%20FSRS--5-C88A20?style=flat-square)](#核心记忆引擎多层-fsrs-5)
 [![Audio](https://img.shields.io/badge/Audio-22%2C874%20Offline%20Clips-4A7C59?style=flat-square)](#五大核心模块)
 [![QQ Group](https://img.shields.io/badge/QQ%E4%BA%A4%E6%B5%81%E7%BE%A4-231071190-12B7F5?style=flat-square)](http://qm.qq.com/cgi-bin/qm/qr?_wv=1027&k=sKP5xRbFa8Vabqyzh5Vinwp6Oa30SdL3&authKey=bkZi51mqxj5ga%2FE2S%2FklSCovzVOF0y9peEf0hz1rr44z7qv4eVXsfLDPjTS3HEau&noverify=0&group_code=231071190)
@@ -27,21 +27,21 @@
 
 ---
 
-## 📦 v4.1.1 双端下载
+## 📦 v4.1.2 双端下载
 
-> 前往 [**v4.1.1 Release 发布页**](https://github.com/nangongyuyou/kana-lyrics/releases/tag/v4.1.1) 下载最新安装包。  
+> 前往 [**v4.1.2 Release 发布页**](https://github.com/nangongyuyou/kana-lyrics/releases/tag/v4.1.2) 下载最新安装包。  
 > **老用户无缝升级提示**：Android 包名与 iOS Bundle ID 均保持 `com.kana.lyrics` 不变，**直接覆盖安装即可 100% 保留全部历史学习记录与记忆曲线**（Android v3.8.0 用户也可直接在 App 内点击「检查更新」一站式自动升级）。
 
 | 平台与版本 | 下载文件 | 体积 | 核心特性 |
 | :--- | :--- | :---: | :--- |
-| **Android 正式签名版** | [`NihongoMage-4.1.1-release.apk`](https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.1.1/NihongoMage-4.1.1-release.apk) | **94.4 MB** | 内置 **22,874** 条高保真 Opus 离线语音、**179** 张手绘教学插画与 **104** 课离线辞典；**惠惠 & 久远寺有珠双开屏 8 帧动画**；App 内一站式自动更新与原子存档回滚保护 |
-| **iOS 未签名自签版** | [`NihongoMage-4.1.1-unsigned.ipa`](https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.1.1/NihongoMage-4.1.1-unsigned.ipa) | **210.6 MB** | 原生 Swift `WKWebView` 容器，包含 **22,874 / 22,874（100%）** 条全量 AAC `.m4a` 离线语音；**惠惠 & 久远寺有珠双开屏 8 帧动画**；静音键播音、后台存档防丢保护与「文件」App 备份直通 |
+| **Android 正式签名版** | [`NihongoMage-4.1.2-release.apk`](https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.1.2/NihongoMage-4.1.2-release.apk) | **94.4 MB** | 内置 **22,874** 条高保真 Opus 离线语音、**179** 张手绘教学插画与 **104** 课离线辞典；**惠惠 & 久远寺有珠双开屏 8 帧动画**；App 内一站式自动更新与原子存档回滚保护 |
+| **iOS 未签名自签版** | [`NihongoMage-4.1.2-unsigned.ipa`](https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.1.2/NihongoMage-4.1.2-unsigned.ipa) | **210.6 MB** | 原生 Swift `WKWebView` 容器，包含 **22,874 / 22,874（100%）** 条全量 AAC `.m4a` 离线语音；**惠惠 & 久远寺有珠双开屏 8 帧动画**；静音键播音、后台存档防丢保护与「文件」App 备份直通 |
 
 <details>
 <summary>🔐 <b>SHA-256 校验码与 iOS 自签安装指南（点击展开）</b></summary>
 
-- **Android APK SHA-256**：`c9afd4cb6096fe0d14bb04e8bfecba23c81a205d4a9f1be9a0594bfdfb9668ad`
-- **iOS IPA SHA-256**：`d982001b7f201dbe6cd31893380995a0f63ee4f1d048186854c01eb86d4d687c`
+- **Android APK SHA-256**：`29c31ef284f22548ad07cf8e0b249eb543e1e5f601f3a029c2064f8773e2ff2d`
+- **iOS IPA SHA-256**：`2c67075408190cd1fe4d48bf19b82b096282d47b0e68a8b5b7032479efffc5f2`
 
 **iOS 未签名 `.ipa` 安装方式**：
 - **巨魔（TrollStore）**：直接把 `.ipa` 分享到 TrollStore 安装，**永久有效不掉签**。
@@ -52,7 +52,7 @@
 
 ---
 
-## 🆕 v4.1.1 更新亮点 · 惠惠 × 久远寺有珠双开屏动画
+## 🆕 v4.1.2 更新亮点 · 惠惠 × 久远寺有珠双开屏动画
 
 <div align="center">
 <img src="screenshots/v381-dual-splash.png" alt="惠惠与久远寺有珠双开屏实跑对照" width="92%">
