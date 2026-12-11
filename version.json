@@ -1,21 +1,21 @@
 {
-  "version": "4.1.2",
-  "tag_name": "v4.1.2",
-  "build": 147,
+  "version": "4.1.3",
+  "tag_name": "v4.1.3",
+  "build": 148,
   "notes": [
-    "升级至 v4.1.2：更换五十音「か」「き」两个假名的真人发音音源，发音更清晰自然",
+    "升级至 v4.1.3：修复一镜到底开屏转场时顶部状态栏颜色异常，转场过程中状态栏与页面衔接更自然",
     "保留原包名 com.kana.lyrics 与相同签名，老用户直接覆盖安装或 App 内一键更新 100% 保留历史学习进度"
   ],
   "assets": {
     "apk": {
-      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.1.2/NihongoMage-4.1.2-release.apk",
+      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.1.3/NihongoMage-4.1.3-release.apk",
       "size": 98969244,
-      "sha256": "29c31ef284f22548ad07cf8e0b249eb543e1e5f601f3a029c2064f8773e2ff2d"
+      "sha256": "29f5245c99231d404099b5cb64839e928452cad60432636f8d72893f8e1b1beb"
     },
     "ipa": {
-      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.1.2/NihongoMage-4.1.2-unsigned.ipa",
-      "size": 220839681,
-      "sha256": "2c67075408190cd1fe4d48bf19b82b096282d47b0e68a8b5b7032479efffc5f2"
+      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.1.3/NihongoMage-4.1.3-unsigned.ipa",
+      "size": 220839674,
+      "sha256": "99538f9bbb2d15c933032846dddace57173ba0348784b3a48abce1ad38438af5"
     }
   },
   "mirrors": [
