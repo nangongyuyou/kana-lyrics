@@ -3,760 +3,1158 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#F8F2E8">
-  <meta name="description" content="日语魔法使 v4.1.8：离线学五十音、新标日与红宝书 19,771 词、2,123 常用汉字，内置 34,527 条语音与五部词典。支持大陆多镜像测速高速下载。">
-  <meta property="og:title" content="日语魔法使 v4.1.8 · 离线背假名、刷词书、写汉字">
-  <meta property="og:description" content="五十音双流体水箱、双词书手选、3D 角色卡片快刷、五部词典默认展开、米字格描红手写。Android 与 iOS 双端同步。">
-  <meta property="og:image" content="https://nangongyuyou.github.io/kana-lyrics/screenshots/v418-hero-banner.png">
-  <link rel="canonical" href="https://nangongyuyou.github.io/kana-lyrics/">
+  <title>日语魔法使 v4.1.8 — 定制美术、单手大拇指交互与多层特调 FSRS-5 假名单词训练</title>
+  <meta name="description" content="日语魔法使 v4.1.8（Android / iOS 离线直装）：定制角色美术与手机单手交互，多层特调 FSRS-5 假名一键动态多题型训练，配套新标日与红宝书 19,771 词、五部离线词典和 2,123 常用汉字。">
   <link rel="icon" href="screenshots/app-icon-256.png" type="image/png">
   <link rel="stylesheet" href="site.css">
-  <title>日语魔法使 v4.1.8 · 离线日语学习工具</title>
 </head>
 <body>
 
-<header class="topbar">
-  <div class="wrap topbar-in">
-    <a class="brand" href="#top">
-      <img src="screenshots/app-icon-256.png" alt="日语魔法使">
-      <span>日语魔法使</span>
-      <span class="ver-pill">v4.1.8</span>
-    </a>
+  <!-- Top Navigation -->
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <a class="brand" href="#top">
+        <img src="screenshots/app-icon-256.png" alt="日语魔法使图标">
+        <span>日语魔法使</span>
+        <span class="brand-ver">v4.1.8</span>
+      </a>
 
-    <div class="mood-switch" role="group" aria-label="切换页面主题">
-      <button class="mood-btn on" type="button" data-set-mood="megumin">🔥 惠惠</button>
-      <button class="mood-btn" type="button" data-set-mood="alice">🕊️ 有珠</button>
-      <button class="mood-btn" type="button" data-set-mood="night">🌙 护眼黑</button>
-    </div>
+      <nav class="nav-links" aria-label="页面导航">
+        <a href="#craft">美术与单手</a>
+        <a href="#kana">FSRS 与假名</a>
+        <a href="#vocab">双词书单词</a>
+        <a href="#mirrors">镜像测速</a>
+      </nav>
 
-    <nav class="top-nav" aria-label="页面导航">
-      <a href="#splash">双开屏</a>
-      <a href="#walkthrough">功能实拍</a>
-      <a href="#reel">全套截图</a>
-      <a href="#download" class="top-dl">测速下载</a>
-    </nav>
-  </div>
-</header>
-
-<main id="top">
-  <!-- HERO + PLAYABLE 3D CARD DECK -->
-  <section class="wrap hero">
-    <div>
-      <div class="hero-kicker">
-        <span class="live-dot"></span>
-        <span>v4.1.8 · Build 153 · Android / iOS 同日更新</span>
-      </div>
-      <h1>背完五十音，<br><mark>新标日、红宝书和汉字</mark><br>直接接着练。</h1>
-      <p class="hero-sub">
-        装完就能断网用，不登录、没广告，也不用自己折腾词典包。19,771 个词、2,123 个常用汉字、34,527 条离线发音和五部词典全打进安装包里了。
-      </p>
-
-      <div class="hero-route-bar" id="heroRouteBar">
-        <span>大陆下载线路：</span>
-        <b id="heroNodeName">正在测速择优…</b>
-        <span class="route-ms" id="heroNodeMs">测速中</span>
-        <a href="#mirrors">手动换节点</a>
-      </div>
-
-      <div class="cta-row">
-        <a class="btn btn-accent js-dl-apk" href="https://ghfast.top/https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.1.8/NihongoMage-4.1.8-release.apk">
-          下载 Android APK（200.1 MB）↓
-        </a>
-        <a class="btn btn-second js-dl-ipa" href="https://ghfast.top/https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.1.8/NihongoMage-4.1.8-unsigned.ipa">
-          下载 iOS IPA（283.8 MB）↓
-        </a>
-      </div>
-
-      <div class="hero-facts">
-        <span><strong>19,771</strong> 词（新标日 + 红宝书）</span>
-        <span><strong>34,527</strong> 条离线发音</span>
-        <span><strong>2,123</strong> 常用汉字</span>
-        <span><strong>5</strong> 部离线词典默认展开</span>
-      </div>
-    </div>
-
-    <!-- Interactive Playable Card Deck -->
-    <div class="deck-stage">
-      <div class="deck-tip" id="deckTip">试着点一下卡片翻面，再点一下看词典详情</div>
-      <div class="deck-wrap" id="deckWrap">
-        <div class="deck-ghost g2"></div>
-        <div class="deck-ghost g1"></div>
-        <div class="play-card" id="playCard" role="button" tabindex="0" aria-label="试玩单词快刷卡片">
-          <div class="card-face front">
-            <div class="card-inner">
-              <div class="card-top">
-                <span class="card-badge" id="cardLesson">红宝书 N4 · 第 15 课</span>
-                <span id="cardCounter">1 / 4</span>
-              </div>
-              <div class="card-main">
-                <div class="card-kanji" id="cardWord">約束</div>
-                <div class="card-sub-hint" id="cardPrompt">想一想这个词怎么读、什么意思</div>
-              </div>
-              <div class="card-foot">轻点翻面核对 · 或点下方按钮切下一张</div>
-            </div>
-          </div>
-          <div class="card-face back">
-            <div class="card-inner">
-              <div class="card-top">
-                <span class="card-badge" id="cardLessonBack">红宝书 N4 · 第 15 课</span>
-                <span>答案面</span>
-              </div>
-              <div class="card-main">
-                <div class="card-kanji" style="font-size:44px" id="cardWordBack">約束</div>
-                <div class="pitch-line">
-                  <span class="pitch-num" id="cardPitchNum">0</span>
-                  <span id="cardReading">や<span class="pitch-bar">くそく</span></span>
-                </div>
-                <div class="card-meaning" id="cardMeaning">约定；规则</div>
-                <div class="card-ex" id="cardEx">友達と映画を見る約束をした。</div>
-              </div>
-              <div class="card-foot">再点一下卡片 → 预览五部词典实机截图</div>
-            </div>
-          </div>
+      <div class="top-right">
+        <div class="mood-switch" role="group" aria-label="切换页面氛围">
+          <button class="mood-btn active" type="button" data-mood="megumin">惠惠</button>
+          <button class="mood-btn" type="button" data-mood="alice">有珠</button>
+          <button class="mood-btn" type="button" data-mood="night">护眼黑</button>
         </div>
-      </div>
-
-      <div class="deck-controls">
-        <button class="rate-btn" type="button" data-swipe="left">← 不会</button>
-        <button class="rate-btn" type="button" data-swipe="up">↑ 吃力</button>
-        <button class="rate-btn" type="button" data-swipe="right">熟悉 →</button>
-        <button class="rate-btn is-detail" type="button" id="openCardShot">看词典实拍</button>
+        <a class="nav-dl" href="#download">下载 v4.1.8</a>
       </div>
     </div>
-  </section>
+  </header>
 
-  <!-- REAL v4.1.8 DUAL SPLASH DRAGGABLE CURTAIN -->
-  <section class="wrap sec" id="splash">
-    <div class="splash-band">
-      <div class="curtain-shell">
-        <div class="curtain-phone">
-          <div class="curtain-stage" id="curtainStage" aria-label="左右拖动对比 v4.1.8 惠惠与久远寺有珠开屏">
-            <img src="screenshots/v418-splash-alice.png" alt="v4.1.8 久远寺有珠开屏实拍">
-            <div class="curtain-top" id="curtainTop">
-              <img src="screenshots/v418-splash-megumin.png" alt="v4.1.8 惠惠开屏实拍">
-            </div>
-            <span class="curtain-tag left">惠惠</span>
-            <span class="curtain-tag right">久远寺有珠</span>
-            <div class="curtain-divider" id="curtainDivider"></div>
-            <div class="curtain-handle" id="curtainHandle">⇄</div>
-          </div>
-        </div>
-        <div class="curtain-snaps">
-          <button class="snap-btn" type="button" data-curtain="100">只看惠惠</button>
-          <button class="snap-btn" type="button" data-curtain="50">左右对半</button>
-          <button class="snap-btn" type="button" data-curtain="0">只看有珠</button>
-        </div>
-      </div>
-
-      <div class="splash-copy">
-        <div class="sec-label">v4.1.8 实机开屏 · 左右拖动对比</div>
-        <h2 class="sec-title">每次冷启动抽一次卡，<br>惠惠和有珠各一半概率。</h2>
-        <p>
-          左边是 v4.1.8 实机截出来的两套 8 帧像素开屏：上面直接亮出你当前背了多少假名、多少单词、坚持了几天、学了多久，下面新增了<strong>累计完成题目</strong>，底部像素小人边跑边加载。
-        </p>
-        <p>
-          想专门看哪一套，在「设置 → 加载页预览」里随时能点开试看，不会影响冷启动的随机概率。卡片快刷的正反面也同步配了这两套人物边框。
-        </p>
-        <div class="skin-notes">
-          <div class="skin-card">
-            <strong>🔥 惠惠</strong>
-            酒红魔法书边框、爆裂日历、红砂沙漏，底下跟着跑的是黑猫逗之助。
-          </div>
-          <div class="skin-card">
-            <strong>🕊️ 久远寺有珠</strong>
-            暖象牙纸面、灰梅墨线、月历配银怀表，旁边飞着蓝知更鸟罗宾。
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- STICKY SCROLLYTELLING WALKTHROUGH -->
-  <section class="wrap sec" id="walkthrough">
-    <div class="sec-label">7 个核心场景 · 边滑边看实机界面</div>
-    <h2 class="sec-title">改了什么、好不好用，直接看真机画面。</h2>
-
-    <div class="story-grid">
-      <div class="story-sticky">
-        <div class="story-phone" id="storyPhone" data-zoom="screenshots/v418-01-home.png" data-cap="五十音主页 · 平片双流体水箱">
-          <div class="story-screen">
-            <img id="storyImg" src="screenshots/v418-01-home.png" alt="实机预览">
-          </div>
-        </div>
-        <div class="story-subtabs" id="storySubtabs">
-          <button class="subtab on" type="button" data-sub="0">主页水箱</button>
-          <button class="subtab" type="button" data-sub="1">五十音图谱</button>
-        </div>
-      </div>
-
-      <div class="story-chapters" id="storyChapters">
-        <article class="chapter active" data-chap="0">
-          <div class="chap-head"><span class="chap-num">01</span><h3>五十音：平假名和片假名分开算帐</h3></div>
-          <p>首页这个双流体水箱不是装饰，它和底层调度用同一套数据。哪边背得慢，题型就会自动往哪边倾斜，不会出现平假名背得滚瓜烂熟、见到片假名两眼一抹黑的情况。旁边 224 假名全景表按 6 档熟练度着色，哪行发红发黄一眼就能看出来。</p>
-          <div class="chap-tags"><span>清音 / 浊音 / 拗音 / 外来音</span><span>假名与纯假名词默写</span><span>假名随机拼填</span></div>
-        </article>
-
-        <article class="chapter" data-chap="1">
-          <div class="chap-head"><span class="chap-num">02</span><h3>双词书手选：想背哪课自己勾，不卡解锁</h3></div>
-          <p>内置《新版标准日本语》104 课（9,117 词）和《红宝书 JLPT N5–N1》144 课（10,654 词），一共 19,771 词。取消了强制按课推进——可以整课换进去练、追加到现有清单，或者逐个把难记的词勾出来。换范围不会删掉你之前攒的熟练度。新标日每课还配了教材要点总结卡和左查词典、右听发音的双色大字课桌。</p>
-          <div class="chap-tags"><span>新标日 104 课总结卡</span><span>红宝书 N5–N1</span><span>34,527 条离线语音</span></div>
-        </article>
-
-        <article class="chapter" data-chap="2">
-          <div class="chap-head"><span class="chap-num">03</span><h3>卡片快刷：点第一下看答案，再点一下进词典</h3></div>
-          <p>4.1.8 新加了二次轻点：刷单词、汉字或假名时，点第一下翻面看读音、声调和意思，觉得拿不准就再点一下直接打开详情页；看完点返回，还稳稳停在同一张卡的背面，不用重刷。卡面任意位置起手就能左滑不会、上滑吃力、右滑熟悉。</p>
-          <div class="chap-tags"><span>3D 立体翻牌</span><span>惠惠 / 有珠双边框</span><span>不跳卡无缝返回</span></div>
-        </article>
-
-        <article class="chapter" data-chap="3">
-          <div class="chap-head"><span class="chap-num">04</span><h3>五部离线词典：点开详情直接展开，省得一个个戳</h3></div>
-          <p>查词最烦点进去全是折叠条。4.1.8 把命中的词典默认全部展开，按固定顺序排好：Tomoshi 中日释义与辨析、大辞泉第二版、大辞林第四版、明鏡国語辞典第三版、三省堂国語辞典第八版（想收起再点标题）。顶卡带 NHK 声调折线、无声化标记、课本例句、自他动词对照和 179 张手绘插画。</p>
-          <div class="chap-tags"><span>五部辞书固定顺序</span><span>NHK 声调折线</span><span>179 张手绘教学插画</span></div>
-        </article>
-
-        <article class="chapter" data-chap="4">
-          <div class="chap-head"><span class="chap-num">05</span><h3>听音 / 看字默写 &amp; 薄弱专练：久刷不停题</h3></div>
-          <p>点开「单词默写」或「汉字默写」旁边的下拉箭头，第一行就能勾上「薄弱词专练」，专打自选清单里总记不住的那几个。手选练习不会被每日学新上限或暂停学新锁死，新词、错题、到期复习和很久没见的词会按节奏轮转，中文释义缺漏或容易泄题时会自动切到听音或反译。</p>
-          <div class="chap-tags"><span>薄弱专练一键开关</span><span>打字 / 纸写双模式</span><span>混合 / 听音 / 看字</span></div>
-        </article>
-
-        <article class="chapter" data-chap="5">
-          <div class="chap-head"><span class="chap-num">06</span><h3>2,123 常用汉字：三形摆一起，米字格真写一遍</h3></div>
-          <p>全库 2,123 个常用汉字都是规范简体释义和部首名。详卡最上面直接把日文新字体、简体中文、旧字体并排摆出来（比如「桜 / 樱 / 櫻」），专门防中日写法差一笔的坑。汉字默写自带大号米字格手写板，描红引导想开就开，解决「看得懂但提笔忘字」。</p>
-          <div class="chap-tags"><span>日 / 简 / 旧三形对照</span><span>音训点按听音</span><span>零剧透语境挖空</span></div>
-        </article>
-
-        <article class="chapter" data-chap="6">
-          <div class="chap-head"><span class="chap-num">07</span><h3>多层 FSRS-5、四维统计与护眼深色</h3></div>
-          <p>看词、听音、打字、纸写、手写各自算独立的 FSRS-5 记忆稳定性，练得多按题数走、停几天按自然天数算衰减。统计页分总览、假名、单词、汉字四块，所有学习数据只存在本机，随时导 JSON 备份；晚上刷题切深色护眼模式，Android 还能在应用内自动测速更新。</p>
-          <div class="chap-tags"><span>分能力 FSRS-5</span><span>本机离线零上传</span><span>浅色温纸 / 深色护眼</span></div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- HORIZONTAL FILMSTRIP REEL -->
-  <section class="wrap sec" id="reel">
-    <div class="reel-head">
-      <div>
-        <div class="sec-label">全套 v4.1.8 实机截图 · 15 张</div>
-        <h2 class="sec-title" style="margin-bottom:0">左右滑动浏览，点任意一张放大看细节</h2>
-      </div>
-      <div class="reel-nav">
-        <button class="reel-arrow" type="button" id="reelPrev" aria-label="向左滚动">←</button>
-        <button class="reel-arrow" type="button" id="reelNext" aria-label="向右滚动">→</button>
-      </div>
-    </div>
-
-    <div class="reel" id="reelTrack">
-      <div class="reel-item" data-zoom="screenshots/v418-splash-megumin.png" data-cap="v4.1.8 惠惠 8 帧像素开屏（含累计完成题目）">
-        <div class="reel-thumb"><img src="screenshots/v418-splash-megumin.png" alt="惠惠开屏" loading="lazy"></div>
-        <strong>惠惠像素开屏</strong><span>含累计做题数与逗之助</span>
-      </div>
-      <div class="reel-item" data-zoom="screenshots/v418-splash-alice.png" data-cap="v4.1.8 久远寺有珠 8 帧像素开屏（含累计完成题目）">
-        <div class="reel-thumb"><img src="screenshots/v418-splash-alice.png" alt="久远寺有珠开屏" loading="lazy"></div>
-        <strong>有珠像素开屏</strong><span>暖象牙纸与蓝知更鸟</span>
-      </div>
-      <div class="reel-item" data-zoom="screenshots/v418-01-home.png" data-cap="五十音主场 · 平片双流体水箱 + 开始刷 + 默写与拼填">
-        <div class="reel-thumb"><img src="screenshots/v418-01-home.png" alt="五十音主场" loading="lazy"></div>
-        <strong>五十音双流体水箱</strong><span>平弱补平 · 片弱补片</span>
-      </div>
-      <div class="reel-item" data-zoom="screenshots/v418-09-kana-table.png" data-cap="五十音全景图谱 · 6 档熟练度色阶">
-        <div class="reel-thumb"><img src="screenshots/v418-09-kana-table.png" alt="五十音表" loading="lazy"></div>
-        <strong>五十音 6 档图谱</strong><span>薄弱行一眼定位</span>
-      </div>
-      <div class="reel-item" data-zoom="screenshots/v418-02-vocab-books.png" data-cap="双词书工作室 · 新标日 + 红宝书 N5–N1 自由手选">
-        <div class="reel-thumb"><img src="screenshots/v418-02-vocab-books.png" alt="双词书工作室" loading="lazy"></div>
-        <strong>双词书手选台</strong><span>19,771 词任意组合</span>
-      </div>
-      <div class="reel-item" data-zoom="screenshots/v418-12-lesson-desk.png" data-cap="新标日 104 课双色大字单词桌 + 教材要点总结卡">
-        <div class="reel-thumb"><img src="screenshots/v418-12-lesson-desk.png" alt="双色单词桌" loading="lazy"></div>
-        <strong>104 课双色课桌</strong><span>左进词典 · 右听发音</span>
-      </div>
-      <div class="reel-item" data-zoom="screenshots/v418-03-card-front.png" data-cap="惠惠卡片快刷正面 · 第一次轻点看答案，再点一下进详情">
-        <div class="reel-thumb"><img src="screenshots/v418-03-card-front.png" alt="惠惠快刷正面" loading="lazy"></div>
-        <strong>惠惠快刷正面</strong><span>二次轻点直达详情</span>
-      </div>
-      <div class="reel-item" data-zoom="screenshots/v418-04-card-back.png" data-cap="久远寺有珠卡片快刷翻面 · NHK 声调与释义">
-        <div class="reel-thumb"><img src="screenshots/v418-04-card-back.png" alt="有珠快刷翻面" loading="lazy"></div>
-        <strong>有珠快刷翻面</strong><span>声调折线与一键重播</span>
-      </div>
-      <div class="reel-item" data-zoom="screenshots/v418-05-dict-top.png" data-cap="词语详解顶卡 · NHK 声调折线、分能力状态与常用例句">
-        <div class="reel-thumb"><img src="screenshots/v418-05-dict-top.png" alt="词语详卡顶卡" loading="lazy"></div>
-        <strong>词语详卡顶卡</strong><span>声调 · 熟练度 · 例句</span>
-      </div>
-      <div class="reel-item" data-zoom="screenshots/v418-05b-dict-expanded.png" data-cap="五部权威离线词典默认全展开 · 大辞泉二版 / 大辞林四版 / 明鏡三版等">
-        <div class="reel-thumb"><img src="screenshots/v418-05b-dict-expanded.png" alt="五部词典展开" loading="lazy"></div>
-        <strong>五部词典默认展开</strong><span>不用一遍遍戳折叠条</span>
-      </div>
-      <div class="reel-item" data-zoom="screenshots/v418-11-weak-menu.png" data-cap="单词默写下拉菜单 · 第一行薄弱词专练 + 打字/纸写 + 出题方式">
-        <div class="reel-thumb"><img src="screenshots/v418-11-weak-menu.png" alt="薄弱专练" loading="lazy"></div>
-        <strong>薄弱专练开关</strong><span>打字 / 纸写随时切</span>
-      </div>
-      <div class="reel-item" data-zoom="screenshots/v418-13-dictation-live.png" data-cap="单词默写 · 新词速认与听音复习">
-        <div class="reel-thumb"><img src="screenshots/v418-13-dictation-live.png" alt="单词默写新词速认" loading="lazy"></div>
-        <strong>默写新词速认</strong><span>先认清声调再动手写</span>
-      </div>
-      <div class="reel-item" data-zoom="screenshots/v418-06-kanji-dark.png" data-cap="汉字专训主页（深色护眼模式）· 2,123 常用汉字">
-        <div class="reel-thumb"><img src="screenshots/v418-06-kanji-dark.png" alt="汉字深色模式" loading="lazy"></div>
-        <strong>汉字深色护眼</strong><span>夜间刷字不刺眼</span>
-      </div>
-      <div class="reel-item" data-zoom="screenshots/v418-08-kanji-detail.png" data-cap="汉字详卡 · 日文 / 简体 / 旧字三形对照与音训听音">
-        <div class="reel-thumb"><img src="screenshots/v418-08-kanji-detail.png" alt="汉字三形对照" loading="lazy"></div>
-        <strong>日/简/旧三形对照</strong><span>专抓中日异形字坑</span>
-      </div>
-      <div class="reel-item" data-zoom="screenshots/v418-14-kanji-write.png" data-cap="汉字语境默写 · 米字格描红手写画板">
-        <div class="reel-thumb"><img src="screenshots/v418-14-kanji-write.png" alt="米字格手写板" loading="lazy"></div>
-        <strong>米字格描红手写</strong><span>描红引导可随时开关</span>
-      </div>
-      <div class="reel-item" data-zoom="screenshots/v418-10-stats.png" data-cap="四维学习统计大厅 · 总览 / 假名 / 单词 / 汉字">
-        <div class="reel-thumb"><img src="screenshots/v418-10-stats.png" alt="四维学习统计" loading="lazy"></div>
-        <strong>四维学习统计</strong><span>打卡 · 正确率 · 三模块进度</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- MAINLAND CHINA SMART MIRROR SPEED-TEST & DOWNLOAD STATION -->
-  <section class="wrap sec" id="download">
-    <div class="dl-station">
-      <div class="dl-head">
+  <main id="top">
+    <!-- HERO: Core #1 Art & One-Handed UX (100% Real v4.1.8 App Screenshots) -->
+    <section class="hero">
+      <div class="wrap hero-grid">
         <div>
-          <div class="sec-label">Download · v4.1.8 (Build 153)</div>
-          <h2 class="sec-title" style="margin-bottom:4px">下载安装包（自动匹配最快大陆镜像）</h2>
-          <p style="margin:0;color:var(--ink-2);font-size:14.5px">
-            老用户用原签名直接覆盖安装，学习进度和自选词单都在。当前下载通道：<strong id="activeNodeLabel">测速中…</strong>
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            v4.1.8 · Build 153 · Android &amp; iOS 全离线
+          </div>
+          <h1>
+            单手就能刷顺的<br>
+            <span class="hl">日语手账</span>，<br>
+            美术和算法都不凑合。
+          </h1>
+          <p class="hero-lead">
+            按键全落在手机大拇指顺手的位置，配上定制角色开屏、快刷卡框和多层特调 FSRS-5。点一下「开始刷」，平片配平、易混对抗、错题描红自己排好；假名练稳了，新标日、红宝书、五部词典和 2,123 个汉字也在同一个包里，断网直接用。
           </p>
-        </div>
-        <button class="btn btn-outline" type="button" id="retestBtn">↻ 重新测速全部节点</button>
-      </div>
 
-      <div class="dl-cards">
-        <div class="pkg-card">
+          <div class="hero-mirror-bar">
+            <span class="hero-mirror-label">当前线路</span>
+            <span class="hero-mirror-name" id="heroMirrorName">测速中…</span>
+            <span class="ms-pill" id="heroMirrorMs">-- ms</span>
+            <a class="hero-mirror-jump" href="#mirrors">⚡ 测速 / 换节点</a>
+          </div>
+
+          <div class="hero-ctas">
+            <a class="btn btn-primary" id="heroApkBtn" href="https://gh.idayer.com/https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.1.8/NihongoMage-4.1.8-release.apk" target="_blank" rel="noopener">
+              下载 Android APK (200.1 MB) ↓
+            </a>
+            <a class="btn btn-teal" id="heroIpaBtn" href="https://gh.idayer.com/https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.1.8/NihongoMage-4.1.8-unsigned.ipa" target="_blank" rel="noopener">
+              下载 iOS IPA (283.8 MB) ↓
+            </a>
+          </div>
+
+          <div class="hero-specs">
+            <span>单手拇指区交互</span>
+            <span>多层特调 FSRS-5</span>
+            <span>9+ 假名动态题型</span>
+            <span>19,771 双词书离线</span>
+          </div>
+        </div>
+
+        <!-- 3-Phone Real Interactive Fan (NO fake HTML card!) -->
+        <div class="hero-stage">
+          <div class="fan-deck" id="fanDeck" aria-label="v4.1.8 真机实拍交互展台">
+            <div class="fan-phone" data-idx="0" data-pos="left" data-cap="惠惠 / 有珠 8 帧像素开屏（v4.1.8 新增累计完成题目）">
+              <img id="heroSplashImg" src="screenshots/v418-splash-megumin.png" alt="日语魔法使 v4.1.8 角色开屏实拍">
+              <span class="fan-badge" id="heroSplashBadge">惠惠 8 帧开屏</span>
+            </div>
+            <div class="fan-phone" data-idx="1" data-pos="center" data-cap="五十音主场：双流体水箱实时配平 + 底部大拇指一键「开始刷」">
+              <img src="screenshots/v418-01-home.png" alt="日语魔法使 v4.1.8 五十音主场双流体水箱实拍">
+              <span class="fan-badge">双流体水箱 · 一键开始刷</span>
+            </div>
+            <div class="fan-phone" data-idx="2" data-pos="right" data-cap="角色定制快刷卡框实拍：单手轻点翻面、再点直达五部词典">
+              <img src="screenshots/v418-03-card-front.png" alt="日语魔法使 v4.1.8 角色定制卡片快刷实拍">
+              <span class="fan-badge">定制卡框 · 单手快刷</span>
+            </div>
+          </div>
+
+          <div class="fan-controls" role="tablist" aria-label="切换前台真机画面">
+            <button class="fan-tab" type="button" data-fan="0">角色开屏</button>
+            <button class="fan-tab active" type="button" data-fan="1">一键开始刷</button>
+            <button class="fan-tab" type="button" data-fan="2">定制卡框</button>
+            <button class="fan-tab" type="button" id="heroZoomBtn">🔍 看大图</button>
+          </div>
+          <div class="fan-hint">点左右真机切到前景；顶部切「惠惠 / 有珠」会同步换开屏</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 1: Core #1 — Art & One-Handed UX -->
+    <section class="sec" id="craft">
+      <div class="wrap">
+        <div class="sec-head">
           <div>
-            <div class="pkg-top">
+            <div class="sec-kicker">CORE 01 · 美术与单手体验</div>
+            <h2 class="sec-title">看着像自己的手账，单手握着能一直刷下去</h2>
+            <p class="sec-sub">界面没有套模板，两套独立绘制的角色主题、和纸底纹和护眼暗色都按手机单手握持重新排过版，全用真机实拍，不拿网页假图充数。</p>
+          </div>
+        </div>
+
+        <div class="craft-grid">
+          <!-- Interactive Real Splash Curtain -->
+          <div class="craft-panel">
+            <div class="craft-panel-top">
+              <div>
+                <h3>双主角 8 帧像素开屏 · 拖动对比</h3>
+                <p>开屏直接亮出假名进度、单词数、学习天数和 v4.1.8 新增的累计刷题数，左右拖滑块看两套画风。</p>
+              </div>
+            </div>
+
+            <div class="curtain-stage">
+              <div class="curtain-phone">
+                <div class="curtain-box" id="curtainBox">
+                  <img src="screenshots/v418-splash-alice.png" alt="久远寺有珠 v4.1.8 开屏实拍">
+                  <img class="curtain-top" id="curtainTop" src="screenshots/v418-splash-megumin.png" alt="惠惠 v4.1.8 开屏实拍">
+                  <span class="curtain-tag left">惠惠</span>
+                  <span class="curtain-tag right">久远寺有珠</span>
+                  <div class="curtain-divider" id="curtainDiv">
+                    <div class="curtain-knob">⇄</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mini-pills">
+              <button class="mini-pill" type="button" data-curtain="100">惠惠全屏</button>
+              <button class="mini-pill active" type="button" data-curtain="50">左右对半</button>
+              <button class="mini-pill" type="button" data-curtain="0">有珠全屏</button>
+              <button class="mini-pill" type="button" data-zoom="screenshots/v418-dual-splash.png" data-cap="惠惠 × 久远寺有珠 v4.1.8 双开屏对比">放大对比</button>
+            </div>
+          </div>
+
+          <!-- Interactive Real Screenshot 3D Phone Flip -->
+          <div class="craft-panel">
+            <div class="craft-panel-top">
+              <div>
+                <h3>定制快刷卡框 · 点击真机翻面</h3>
+                <p>卡片正面是惠惠边框，点一下手机画面真机 3D 翻到久远寺有珠背面；App 里再轻点一下就直接进词典。</p>
+              </div>
+            </div>
+
+            <div class="flip-stage">
+              <div class="flip-phone" id="flipPhone" role="button" tabindex="0" aria-label="点击翻转真机卡片截图">
+                <div class="flip-face front">
+                  <img id="flipFrontImg" src="screenshots/v418-03-card-front.png" alt="惠惠定制边框卡片正面实拍">
+                </div>
+                <div class="flip-face back">
+                  <img id="flipBackImg" src="screenshots/v418-04-card-back.png" alt="久远寺有珠定制边框卡片翻面实拍">
+                </div>
+              </div>
+            </div>
+
+            <div class="mini-pills">
+              <button class="mini-pill active" type="button" id="flipToggleBtn">⇄ 翻转看背面</button>
+              <button class="mini-pill" type="button" id="flipKanjiBtn">看汉字惠惠框</button>
+              <button class="mini-pill" type="button" id="flipZoomBtn">放大当前实拍</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="ux-strip">
+          <div class="ux-card">
+            <span class="ux-card-tag">大拇指热区</span>
+            <h4>高频按键全落在屏幕下半区</h4>
+            <p>「▶ 开始刷」「忘了，直接强化记忆」「练好了，下一题」「重播」全部沉底放大。坐地铁单手抓扶手，另一只手也能顺畅刷完一组。</p>
+          </div>
+          <div class="ux-card">
+            <span class="ux-card-tag">防误触大格子</span>
+            <h4>不抠小图标，点哪里都干脆</h4>
+            <p>听音选字、平片互转、听一串点出来都是整块圆角大按钮；快刷时点一下看答案、再点一下进词典，操作路径压到最短。</p>
+          </div>
+          <div class="ux-card">
+            <span class="ux-card-tag">和纸 × 护眼黑</span>
+            <h4>暖纸底色和深色模式双配</h4>
+            <p>白天用低反光暖米和纸加细圆点，晚上切深色护眼模式，字体粗细和对比度都单独校过，长时间盯屏不刺眼。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: Core #2 — Multi-Layer Custom FSRS-5 & Kana One-Tap Dynamic Drills -->
+    <section class="sec" id="kana">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <div class="sec-kicker">CORE 02 · 多层特调 FSRS-5 × 假名多题型</div>
+            <h2 class="sec-title">点一下「开始刷」，算法盯着你的弱项动态排题</h2>
+            <p class="sec-sub">不用每天纠结今天背哪一行、练平假名还是片假名。多层特调 FSRS-5 把听、认、互转、手写拆开算账，一键直接开刷；点击下方任意题型看真机实拍，还能开启单手拇指热区示意。</p>
+          </div>
+        </div>
+
+        <div class="kana-stage">
+          <!-- Left: 7 Interactive Real Kana Mode Cards -->
+          <div class="drill-list" id="drillList">
+            <button class="drill-item span-2 active" type="button" data-drill="home">
+              <div class="drill-item-head">
+                <strong>▶ 一键开始刷 · 双流体水箱实时配平</strong>
+                <span class="drill-chip">主入口</span>
+              </div>
+              <p>顶部流体水箱实时显示平假名和片假名的记忆占比（如图 46.9% / 53.1%）。哪边偏弱，点下「开始刷」就自动给哪边加权重，顺手把下面必练的默写和拼填入口也摆在一起。</p>
+            </button>
+
+            <button class="drill-item" type="button" data-drill="reinforce">
+              <div class="drill-item-head">
+                <strong>错题即刻强化 · 笔顺动画描红</strong>
+                <span class="drill-chip">核心亮点</span>
+              </div>
+              <p>答错或点「忘了」不会一划而过：当场跳出不计分强化页，左下循环播放笔顺动画，中间大画板开描红跟写，练顺再点底部「练好了，下一题」。</p>
+            </button>
+
+            <button class="drill-item" type="button" data-drill="hear">
+              <div class="drill-item-head">
+                <strong>听音选字 · 易混片假名对抗阵</strong>
+                <span class="drill-chip">易混池</span>
+              </div>
+              <p>专挑长得像的片假名（シ/ツ、ソ/ン、ヒ/ビ/ピ 等）放进同屏 4×4 大格子，逼着耳朵和眼睛同时过关。</p>
+            </button>
+
+            <button class="drill-item" type="button" data-drill="pair">
+              <div class="drill-item-head">
+                <strong>平片互转 · 破除片假名盲区</strong>
+                <span class="drill-chip">双向互认</span>
+              </div>
+              <p>出平假名秒点对应片假名，或反过来考。专治「平假名滚瓜烂熟，看到外来语就卡壳」。</p>
+            </button>
+
+            <button class="drill-item" type="button" data-drill="chain">
+              <div class="drill-item-head">
+                <strong>听一串点出来 · 多拍语流连击</strong>
+                <span class="drill-chip">连续语流</span>
+              </div>
+              <p>连读一串假名，按顺序从 6×4 盘面一拍一拍点进顶部词槽，提前适应真实日语连读速度。</p>
+            </button>
+
+            <button class="drill-item" type="button" data-drill="write">
+              <div class="drill-item-head">
+                <strong>拼填 / 单字默写 / 纯假名词默写</strong>
+                <span class="drill-chip">4 种输出</span>
+              </div>
+              <p>既有防写错促音拗音的「假名拼填」，也有满屏手写画板的单假名与纯假名词默写，右侧可切 4 张真机图细看。</p>
+            </button>
+
+            <button class="drill-item" type="button" data-drill="table">
+              <div class="drill-item-head">
+                <strong>6 档热力图谱 · 一眼盯住薄弱行</strong>
+                <span class="drill-chip">224 项追踪</span>
+              </div>
+              <p>清音、浊音、半浊音、拗音共 224 项按「未学 → 薄弱 → 学习中 → 熟悉 → 掌握 → 稳固」六色标出，哪行欠账一清二楚。</p>
+            </button>
+          </div>
+
+          <!-- Right: Sticky Live Real Phone Viewport + Thumb Reach Toggle -->
+          <div class="phone-dock">
+            <div class="dock-head">
+              <span class="dock-title" id="kanaDockTitle">双流体水箱 · 一键开始刷</span>
+              <button class="thumb-toggle" type="button" id="thumbToggle">👍 显示拇指热区</button>
+            </div>
+
+            <div class="phone-frame">
+              <div class="phone-screen" id="kanaPhoneScreen" title="点击放大查看高清原图">
+                <img id="kanaPhoneImg" src="screenshots/v418-01-home.png" alt="假名训练真机截图">
+                <div class="thumb-arc">
+                  <div class="thumb-arc-label">↓ 单手大拇指自然扫掠区</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="dock-subtabs" id="kanaSubtabs" hidden>
+              <button class="mini-pill active" type="button" data-subimg="screenshots/v418-kana-tiles.png" data-subnote="假名拼填：按读音依次从 6×4 盘面拼出完整词，专门练促音、长音和拗音。">假名拼填</button>
+              <button class="mini-pill" type="button" data-subimg="screenshots/v418-kana-dictation.png" data-subnote="纯假名词默写：听整词录音，一格一字在手写画板上写出片假名或平假名。">纯假名词默写</button>
+              <button class="mini-pill" type="button" data-subimg="screenshots/v418-kana-write.png" data-subnote="听音单字默写：满屏手写画板，底部清空 / 看答案都在拇指边。">单字默写</button>
+              <button class="mini-pill" type="button" data-subimg="screenshots/v418-kana-sound.png" data-subnote="看字选声音：2×2 巨型单手大按键，不看屏幕角落直接盲点。">看字选音</button>
+            </div>
+
+            <div class="dock-note" id="kanaDockNote">
+              水箱左右两股流体实时反映平假名与片假名熟练比例，点中间「▶ 开始刷」由多层 FSRS-5 自动分配下一题。点击手机图可放大。
+            </div>
+          </div>
+        </div>
+
+        <!-- Multi-layer FSRS-5 Concrete Mechanics -->
+        <div class="fsrs-grid">
+          <div class="fsrs-card">
+            <div class="fsrs-num">LAYER 01 · 分能力独立建模</div>
+            <h4>听得懂、认得出、写得对，分开记账</h4>
+            <p>每个假名的听音、辨形、平片互转、手写都有各自独立的稳定度（S）、难度（D）和遗忘曲线（R）。听音早过了关但手写老忘，算法就只加码手写题，不拿送分题凑数。</p>
+          </div>
+          <div class="fsrs-card">
+            <div class="fsrs-num">LAYER 02 · 耗时自校准 + 平片配平</div>
+            <h4>秒答拉长周期，犹豫半天不放水</h4>
+            <p>记录你每类题型的答题耗时中位数：干净秒选自动推进间隔，盯着选项犹豫半天才蒙对会自动收紧复测时间；同时按平片强弱实时配平出题比例。</p>
+          </div>
+          <div class="fsrs-card">
+            <div class="fsrs-num">LAYER 03 · 错题防悬崖 + 即刻强化</div>
+            <h4>忘一次不清零，当场描红把印象压实</h4>
+            <p>学了很久的假名偶尔卡壳，不会把记忆稳定度直接打回零，而是按遗忘程度平滑退级，同时马上插入一张带笔顺动画的强化练习卡，练完再继续刷。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: Core #3 — Secondary: Vocab Page -->
+    <section class="sec" id="vocab">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <div class="sec-kicker teal">CORE 03 · 其次是单词页面</div>
+            <h2 class="sec-title">假名刷稳了，两套教材单词直接接着练</h2>
+            <p class="sec-sub">不用导词包、不用找发音源、也不卡前置解锁。新标日与红宝书全部打进安装包，手选到哪课就刷哪课。</p>
+          </div>
+        </div>
+
+        <div class="vocab-stage">
+          <!-- Left: Real Vocab Phone Preview -->
+          <div class="phone-dock">
+            <div class="dock-head">
+              <span class="dock-title" id="vocabDockTitle">新标日 × 红宝书 · 自由手选清单</span>
+              <span class="ms-pill">真机实拍</span>
+            </div>
+
+            <div class="phone-frame">
+              <div class="phone-screen" id="vocabPhoneScreen" title="点击放大查看高清原图">
+                <img id="vocabPhoneImg" src="screenshots/v418-02-vocab-books.png" alt="单词页面真机实拍">
+              </div>
+            </div>
+
+            <div class="dock-subtabs" id="vocabSubtabs" hidden>
+              <button class="mini-pill active" type="button" data-vsubimg="screenshots/v418-05b-dict-expanded.png" data-vsubnote="大辞泉二版、大辞林四版、明鏡三版、小学馆日中、MOJi辞书按来源分块，进页默认全展开，免得反复点折叠。">五部词典展开</button>
+              <button class="mini-pill" type="button" data-vsubimg="screenshots/v418-05-dict-top.png" data-vsubnote="词典顶部带 NHK 声调、假名注音与双语例句，点一下就能离线听整句读音。">顶卡声调与例句</button>
+            </div>
+
+            <div class="dock-note" id="vocabDockNote">
+              新标日 104 课与红宝书 N5–N1 144 课任选，支持整课替换或逐词勾选，上方直接看到已学、待巩固与熟练数量。
+            </div>
+          </div>
+
+          <!-- Right: Facts + 4 Interactive Mode Tabs -->
+          <div>
+            <div class="vocab-facts">
+              <div class="vfact">
+                <b>19,771</b>
+                <span>新标日 9,117 + 红宝书 10,654</span>
+              </div>
+              <div class="vfact">
+                <b>34,527</b>
+                <span>内置离线真人/词条语音</span>
+              </div>
+              <div class="vfact">
+                <b>5 部词典</b>
+                <span>默认展开 + 179 手绘插画</span>
+              </div>
+            </div>
+
+            <div class="vocab-tabs" id="vocabTabs">
+              <button class="vtab active" type="button" data-vocab="books">
+                <strong>双词书自由手选 · 整课替换或逐词增减</strong>
+                <p>《新版标准日本语》初级到高级 104 课 +《红宝书》N5–N1 144 课，想先背哪课自己勾，不强迫你按固定顺序解锁。</p>
+              </button>
+              <button class="vtab" type="button" data-vocab="desk">
+                <strong>104 课双色大字单词桌 · 自带教材要点</strong>
+                <p>大字号分色排版，进课先看当课重点提示卡，点词即播离线发音，零碎时间当手账生词本翻阅很省眼。</p>
+              </button>
+              <button class="vtab" type="button" data-vocab="dict">
+                <strong>二次轻点直达词典 · 五部离线释义默认展开</strong>
+                <p>快刷时点一下看答案，再点一下直接进详情页；五部权威日日/日中词典全部默认展开，不用一条条手动点开。</p>
+              </button>
+              <button class="vtab" type="button" data-vocab="weak">
+                <strong>薄弱词专练 · 打字与纸写默写不卡题</strong>
+                <p>默写下拉第一行勾选「薄弱词专练」，专门回头清理老忘的词；支持手机打字或纸笔自检，快刷和默写自动穿插新词与复习。</p>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: Supporting — Kanji & Local Stats (Compact Strip) -->
+    <section class="sec" id="more">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <div class="sec-kicker teal">ALSO INCLUDED · 汉字专训与本地统计</div>
+            <h2 class="sec-title">同包附带 2,123 常用汉字与纯本地统计</h2>
+            <p class="sec-sub">和假名、单词共用同一套 FSRS-5 记忆调度与单手体验，全程不登录、无广告、无内购，数据纯本地随时导出备份。</p>
+          </div>
+        </div>
+
+        <div class="more-grid">
+          <div class="more-card">
+            <div class="more-shot" data-zoom="screenshots/v418-08-kanji-detail.png" data-cap="常用汉字详卡：日文新字体 / 简体 / 繁体旧字体三形对照">
+              <img src="screenshots/v418-08-kanji-detail.png" alt="常用汉字三形对照详卡实拍">
+            </div>
+            <h4>日 / 简 / 旧三形对照</h4>
+            <p>2,123 个常用汉字同屏列出日文新字体、简体与繁体旧字形，配音读、训读与高频例词。</p>
+          </div>
+
+          <div class="more-card">
+            <div class="more-shot" data-zoom="screenshots/v418-14-kanji-write.png" data-cap="汉字语境挖空默写 + 米字格描红">
+              <img src="screenshots/v418-14-kanji-write.png" alt="汉字语境默写与米字格描红实拍">
+            </div>
+            <h4>语境挖空 + 米字格描红</h4>
+            <p>把汉字放回真实日语词汇里挖空默写，配米字格手写板，避免孤立背单字转头就忘。</p>
+          </div>
+
+          <div class="more-card">
+            <div class="more-shot" data-zoom="screenshots/v418-10-stats.png" data-cap="四维统计大厅：假名 / 单词 / 汉字三模块进度与准确率">
+              <img src="screenshots/v418-10-stats.png" alt="四维统计大厅实拍">
+            </div>
+            <h4>四维统计与本地备份</h4>
+            <p>假名、单词、汉字三线累计题数、准确率与时长一目了然，随时导出 JSON 换机不丢档。</p>
+          </div>
+
+          <div class="more-card">
+            <div class="more-shot" data-zoom="screenshots/v418-06-kanji-dark.png" data-cap="深色护眼模式实拍：全模块同步适配">
+              <img src="screenshots/v418-06-kanji-dark.png" alt="深色护眼模式实拍">
+            </div>
+            <h4>全离线深色护眼模式</h4>
+            <p>装完即可开飞行模式使用，夜间刷题自动压低刺眼亮白，零推送、零广告弹窗。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: Download + Curated Mirrors & Manual Latency Test Console -->
+    <section class="sec" id="download">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <div class="sec-kicker">DOWNLOAD · v4.1.8 (Build 153)</div>
+            <h2 class="sec-title">下载安装包 · 精选大陆高速镜像测速台</h2>
+            <p class="sec-sub">下方两个下载按钮会随你选中的镜像线路实时更新。页面打开后自动分批测速并切到最快大陆节点，你也可以随时点「⚡ 手动测试延迟」重新测速或手动挑选节点。</p>
+          </div>
+        </div>
+
+        <div class="dl-cards">
+          <div class="dl-card">
+            <div class="dl-top">
               <h3>Android 正式签名版</h3>
-              <span class="pkg-size">200.1 MB · APK</span>
+              <span class="dl-size">200.1 MB · APK</span>
             </div>
-            <p class="pkg-desc" style="margin-top:8px">
-              Android 7.0 及以上。内置 34,527 条离线语音、双词书、五部词典和 179 张插画，后续版本可直接在 App 内测速更新。
-            </p>
+            <p class="dl-desc">Android 7.0 及以上。内置 34,527 条离线语音、双词书、五部词典与 179 张插画，后续版本支持在 App 内测速直更。</p>
+            <div class="dl-actions">
+              <a class="btn btn-primary" id="dlApkBtn" href="https://gh.idayer.com/https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.1.8/NihongoMage-4.1.8-release.apk" target="_blank" rel="noopener">立即下载 APK ↓</a>
+              <button class="btn btn-ghost" type="button" id="copyApkBtn">复制加速链接</button>
+            </div>
+            <div class="sha-box">
+              <code>SHA-256  383b4e522d1bccf95e61fdd9f19e057e00dc4b59c11109ca62c75e4bd383a1c0</code>
+              <button class="copy-mini" type="button" data-copy="383b4e522d1bccf95e61fdd9f19e057e00dc4b59c11109ca62c75e4bd383a1c0">复制</button>
+            </div>
           </div>
-          <div class="pkg-actions">
-            <a class="btn btn-accent js-dl-apk" href="https://ghfast.top/https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.1.8/NihongoMage-4.1.8-release.apk">
-              立即下载 APK ↓
-            </a>
-            <button class="btn btn-outline" type="button" id="copyApkLink">复制加速链接</button>
-          </div>
-          <div class="hash-line">
-            <span>SHA-256</span>
-            <code>383b4e522d1bccf95e61fdd9f19e057e00dc4b59c11109ca62c75e4bd383a1c0</code>
-            <button class="mini-btn" type="button" data-copy="383b4e522d1bccf95e61fdd9f19e057e00dc4b59c11109ca62c75e4bd383a1c0">复制</button>
-          </div>
-        </div>
 
-        <div class="pkg-card">
-          <div>
-            <div class="pkg-top">
+          <div class="dl-card">
+            <div class="dl-top">
               <h3>iOS 未签名自签版</h3>
-              <span class="pkg-size">283.8 MB · IPA</span>
+              <span class="dl-size">283.8 MB · IPA</span>
             </div>
-            <p class="pkg-desc" style="margin-top:8px">
-              与 Android 同步至 4.1.8（Build 153），含全量离线 AAC 语音。可用 TrollStore 巨魔永久安装，或用 SideStore / AltStore / Sideloadly / 轻松签自签。
-            </p>
-          </div>
-          <div class="pkg-actions">
-            <a class="btn btn-second js-dl-ipa" href="https://ghfast.top/https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.1.8/NihongoMage-4.1.8-unsigned.ipa">
-              立即下载 IPA ↓
-            </a>
-            <button class="btn btn-outline" type="button" id="copyIpaLink">复制加速链接</button>
-          </div>
-          <div class="hash-line">
-            <span>SHA-256</span>
-            <code>f438e6b762ecb0690a72682c5fc3f81230af2b97dd2fc6b4a84f3a6f01b89ce9</code>
-            <button class="mini-btn" type="button" data-copy="f438e6b762ecb0690a72682c5fc3f81230af2b97dd2fc6b4a84f3a6f01b89ce9">复制</button>
+            <p class="dl-desc">与 Android 同日更新至 4.1.8（Build 153），含全量离线 AAC 语音。支持 TrollStore 巨魔永久安装，或 SideStore / AltStore / Sideloadly / 轻松签自签。</p>
+            <div class="dl-actions">
+              <a class="btn btn-teal" id="dlIpaBtn" href="https://gh.idayer.com/https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.1.8/NihongoMage-4.1.8-unsigned.ipa" target="_blank" rel="noopener">立即下载 IPA ↓</a>
+              <button class="btn btn-ghost" type="button" id="copyIpaBtn">复制加速链接</button>
+            </div>
+            <div class="sha-box">
+              <code>SHA-256  f438e6b762ecb0690a72682c5fc3f81230af2b97dd2fc6b4a84f3a6f01b89ce9</code>
+              <button class="copy-mini" type="button" data-copy="f438e6b762ecb0690a72682c5fc3f81230af2b97dd2fc6b4a84f3a6f01b89ce9">复制</button>
+            </div>
           </div>
         </div>
-      </div>
 
-      <!-- 16-Node Speed-Test Board -->
-      <div class="mirror-box" id="mirrors">
-        <div class="mirror-top">
+        <!-- Curated Mirrors Console with Prominent Manual Latency Test Button -->
+        <div class="mirror-box" id="mirrors">
+          <div class="mirror-head">
+            <div>
+              <h3>⚡ 精选高速镜像测速台（12 条实测可用线路）</h3>
+              <p class="mirror-status" id="mirrorStatus">准备分批测速中（每次并发 4 条，避免挤占连接造成误超时）…</p>
+            </div>
+            <div class="mirror-toolbar">
+              <button class="btn-test" type="button" id="manualTestBtn">⚡ 手动测试延迟</button>
+              <button class="btn-tool" type="button" id="pickFastBtn">自动选最快</button>
+              <button class="btn-tool" type="button" id="sortMirrorBtn">按延迟排序</button>
+            </div>
+          </div>
+
+          <div class="mirror-progress" aria-hidden="true">
+            <div class="mirror-progress-bar" id="mirrorProgBar"></div>
+          </div>
+
+          <div class="mirror-grid" id="mirrorGrid"></div>
+        </div>
+
+        <!-- QQ Group -->
+        <div class="qq-bar">
           <div>
-            <h3>📡 下载节点实时测速台（共 16 条实测线路）</h3>
-            <p id="mirrorSummary">页面打开时会自动并发探测全部大陆镜像与 GitHub 直连，默认选中延迟最低的可用线路；点任意节点即可手动切换。</p>
+            <strong>交流与反馈 QQ 群：231071190</strong>
+            <span>遇到下载慢、安装问题、算法调优或者想要新功能，直接来群里说最快。</span>
+          </div>
+          <div class="qq-actions">
+            <a class="btn btn-ghost" style="padding:10px 16px;font-size:13.5px" href="http://qm.qq.com/cgi-bin/qm/qr?_wv=1027&amp;k=sKP5xRbFa8Vabqyzh5Vinwp6Oa30SdL3&amp;authKey=bkZi51mqxj5ga%2FE2S%2FklSCovzVOF0y9peEf0hz1rr44z7qv4eVXsfLDPjTS3HEau&amp;noverify=0&amp;group_code=231071190" target="_blank" rel="noopener">一键加群 ↗</a>
+            <button class="btn btn-ghost" style="padding:10px 16px;font-size:13.5px" type="button" data-copy="231071190">复制群号</button>
           </div>
         </div>
-        <div class="mirror-grid" id="mirrorGrid"></div>
       </div>
+    </section>
+  </main>
 
-      <div class="qq-strip">
-        <div>
-          <strong>💬 交流与反馈 QQ 群：231071190</strong>
-          <span>遇到 Bug、下载慢或者有功能建议，直接来群里说最快。</span>
-        </div>
-        <div style="display:flex;gap:10px;flex-wrap:wrap">
-          <a class="btn btn-outline" href="http://qm.qq.com/cgi-bin/qm/qr?_wv=1027&k=sKP5xRbFa8Vabqyzh5Vinwp6Oa30SdL3&authKey=bkZi51mqxj5ga%2FE2S%2FklSCovzVOF0y9peEf0hz1rr44z7qv4eVXsfLDPjTS3HEau&noverify=0&group_code=231071190">一键加群 ↗</a>
-          <button class="btn btn-outline" type="button" data-copy="231071190">复制群号</button>
-        </div>
+  <footer>
+    <div class="wrap foot-in">
+      <span>日语魔法使 · v4.1.8 (Build 153) · 纯本地离线日语训练应用</span>
+      <div class="foot-links">
+        <a href="https://github.com/nangongyuyou/kana-lyrics" target="_blank" rel="noopener">GitHub 主页</a>
+        <a href="https://github.com/nangongyuyou/kana-lyrics/releases/tag/v4.1.8" target="_blank" rel="noopener">v4.1.8 发布页</a>
+        <a href="https://github.com/nangongyuyou/kana-lyrics/blob/main/CHANGELOG.md" target="_blank" rel="noopener">更新日志</a>
       </div>
     </div>
-  </section>
-</main>
+  </footer>
 
-<footer class="wrap foot">
-  <span>日语魔法使 · v4.1.8 (Build 153)</span>
-  <div class="foot-links">
-    <a href="https://github.com/nangongyuyou/kana-lyrics">GitHub 发布页 ↗</a>
-    <a href="https://github.com/nangongyuyou/kana-lyrics/blob/main/CHANGELOG.md">历史更新日志（v1.0–v4.1.8）↗</a>
-    <a href="https://github.com/nangongyuyou/kana-lyrics/releases/tag/v4.1.8">v4.1.8 安装包 ↗</a>
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox-close" type="button" id="lbClose" aria-label="关闭大图">×</button>
+    <img id="lbImg" src="" alt="放大预览">
+    <div class="lightbox-cap" id="lbCap"></div>
   </div>
-</footer>
 
-<div class="modal" id="lightbox" role="dialog" aria-modal="true" aria-label="截图放大预览">
-  <button class="modal-close" id="lbClose" type="button" aria-label="关闭">×</button>
-  <div class="modal-in">
-    <img id="lbImg" src="" alt="">
-    <div class="modal-cap" id="lbCap"></div>
-  </div>
-</div>
+  <div class="site-toast" id="siteToast" role="status" aria-live="polite"></div>
 
-<script>
-// ========== 1. 3-Mood Live Theme Switcher ==========
-const moodBtns = document.querySelectorAll('[data-set-mood]');
-moodBtns.forEach(btn => {
-  btn.addEventListener('click', () => {
-    const mood = btn.dataset.setMood;
-    document.documentElement.setAttribute('data-mood', mood);
-    moodBtns.forEach(b => b.classList.toggle('on', b === btn));
-    if (mood === 'alice') setCurtain(18);
-    else if (mood === 'megumin') setCurtain(82);
-  });
-});
+  <script>
+  (function () {
+    'use strict';
 
-// ========== 2. Playable 3D Flashcard Deck in Hero ==========
-const DEMO_CARDS = [
-  { lesson:'红宝书 N4 · 第 15 课', word:'約束', pitchNum:'0', reading:'や<span class="pitch-bar">くそく</span>', meaning:'约定；规则', ex:'友達と映画を見る約束をした。', shot:'screenshots/v418-05b-dict-expanded.png', shotCap:'二次轻点直达详情 · 五部离线词典默认全展开' },
-  { lesson:'红宝书 N5 · 第 6 课', word:'起きる', pitchNum:'2', reading:'お<span class="pitch-bar">き</span>る', meaning:'起床；站起来；发生', ex:'毎朝5時に起きる。', shot:'screenshots/v418-05-dict-top.png', shotCap:'起きる 词语详卡 · NHK 声调折线与常用例句' },
-  { lesson:'2,123 常用汉字 · #904', word:'桜', pitchNum:'0', reading:'さ<span class="pitch-bar">くら</span>', meaning:'樱花（日文 桜 / 简体 樱 / 旧字 櫻）', ex:'桜茶（さくらちゃ）· 木字旁 10 画', shot:'screenshots/v418-08-kanji-detail.png', shotCap:'桜 汉字详卡 · 日/简/旧三形对照与音训听音' },
-  { lesson:'新标日初级 · 第 5 课', word:'勉強', pitchNum:'0', reading:'べ<span class="pitch-bar">んきょう</span>', meaning:'学习；用功', ex:'毎日日本語を勉強しています。', shot:'screenshots/v418-12-lesson-desk.png', shotCap:'新标日 104 课双色大字单词桌与教材要点总结' }
-];
-let cardIdx = 0, cardFlipped = false;
-const playCard = document.getElementById('playCard');
-const deckTip = document.getElementById('deckTip');
+    var APK_RAW = 'https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.1.8/NihongoMage-4.1.8-release.apk';
+    var IPA_RAW = 'https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.1.8/NihongoMage-4.1.8-unsigned.ipa';
+    var PROBE_RAW = 'https://raw.githubusercontent.com/nangongyuyou/kana-lyrics/main/version.json';
 
-function renderCard() {
-  const c = DEMO_CARDS[cardIdx];
-  document.getElementById('cardLesson').textContent = c.lesson;
-  document.getElementById('cardLessonBack').textContent = c.lesson;
-  document.getElementById('cardCounter').textContent = `${cardIdx + 1} / ${DEMO_CARDS.length}`;
-  document.getElementById('cardWord').textContent = c.word;
-  document.getElementById('cardWordBack').textContent = c.word;
-  document.getElementById('cardPitchNum').textContent = c.pitchNum;
-  document.getElementById('cardReading').innerHTML = c.reading;
-  document.getElementById('cardMeaning').textContent = c.meaning;
-  document.getElementById('cardEx').textContent = c.ex;
-  cardFlipped = false;
-  playCard.classList.remove('flipped', 'fly-left', 'fly-right', 'fly-up');
-  deckTip.textContent = '试着点一下卡片翻面，再点一下看词典实拍';
-}
+    /* 12 curated browser-verified fast nodes (11 CN mirrors + GitHub Direct, exact 4x3 grid) */
+    var MIRRORS = [
+      { id: 'idayer',   host: 'gh.idayer.com',        prefix: 'https://gh.idayer.com/',        tag: '大陆高速',    cors: true,  cn: true },
+      { id: 'ghporg',   host: 'gh-proxy.org',         prefix: 'https://gh-proxy.org/',         tag: '边缘加速',    cors: true,  cn: true },
+      { id: 'ghfast',   host: 'ghfast.top',           prefix: 'https://ghfast.top/',           tag: '大陆优选',    cors: true,  cn: true },
+      { id: 'ghpcom',   host: 'gh-proxy.com',         prefix: 'https://gh-proxy.com/',         tag: '官方主站',    cors: true,  cn: true },
+      { id: 'dpik',     host: 'gh.dpik.top',          prefix: 'https://gh.dpik.top/',          tag: '大陆镜像',    cors: true,  cn: true },
+      { id: 'nxnow',    host: 'gh.nxnow.top',         prefix: 'https://gh.nxnow.top/',         tag: '大陆高速',    cors: true,  cn: true },
+      { id: 'qninq',    host: 'gh.qninq.cn',          prefix: 'https://gh.qninq.cn/',          tag: '国内节点',    cors: true,  cn: true },
+      { id: 'v6org',    host: 'v6.gh-proxy.org',      prefix: 'https://v6.gh-proxy.org/',      tag: '双栈高速',    cors: true,  cn: true },
+      { id: 'geeker',   host: 'ghfile.geekertao.top', prefix: 'https://ghfile.geekertao.top/', tag: '大文件专线',  cors: true,  cn: true },
+      { id: 'ghpcc',    host: 'githubproxy.cc',       prefix: 'https://githubproxy.cc/',       tag: '高速直下',    cors: false, cn: true },
+      { id: 'ghpvip',   host: 'ghproxy.vip',          prefix: 'https://ghproxy.vip/',          tag: '备用直下',    cors: false, cn: true },
+      { id: 'direct',   host: 'GitHub 官方直连',       prefix: '',                              tag: '海外 / 代理', cors: true,  cn: false }
+    ];
 
-function handleCardTap() {
-  if (!cardFlipped) {
-    cardFlipped = true;
-    playCard.classList.add('flipped');
-    deckTip.textContent = '已翻到答案面 —— 再点一下打开词典详情实拍！';
-  } else {
-    const c = DEMO_CARDS[cardIdx];
-    openLightbox(c.shot, c.shotCap);
-  }
-}
+    var state = {
+      selectedId: 'idayer',
+      results: {},   // id -> { status: 'idle'|'testing'|'ok'|'fail', ms: number|null }
+      testingAll: false,
+      fanCenter: 1,
+      mood: 'megumin',
+      flipMode: 'vocab'
+    };
 
-function swipeCard(dir) {
-  playCard.classList.remove('flipped');
-  playCard.classList.add('fly-' + dir);
-  setTimeout(() => {
-    cardIdx = (cardIdx + 1) % DEMO_CARDS.length;
-    renderCard();
-  }, 260);
-}
+    /* Toast */
+    var toastTimer = null;
+    function showToast(msg) {
+      var el = document.getElementById('siteToast');
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () { el.classList.remove('show'); }, 2200);
+    }
 
-playCard.addEventListener('click', handleCardTap);
-playCard.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); handleCardTap(); } });
-document.querySelectorAll('[data-swipe]').forEach(b => b.addEventListener('click', () => swipeCard(b.dataset.swipe)));
-document.getElementById('openCardShot').addEventListener('click', () => {
-  const c = DEMO_CARDS[cardIdx];
-  openLightbox(c.shot, c.shotCap);
-});
-
-// ========== 3. Draggable Dual-Splash Curtain ==========
-const curtainStage = document.getElementById('curtainStage');
-const curtainTop = document.getElementById('curtainTop');
-const curtainDivider = document.getElementById('curtainDivider');
-const curtainHandle = document.getElementById('curtainHandle');
-let draggingCurtain = false;
-
-function setCurtain(pct) {
-  const p = Math.max(0, Math.min(100, pct));
-  curtainTop.style.clipPath = `inset(0 ${100 - p}% 0 0)`;
-  curtainDivider.style.left = p + '%';
-  curtainHandle.style.left = p + '%';
-}
-function updateCurtainFromClientX(clientX) {
-  const rect = curtainStage.getBoundingClientRect();
-  setCurtain(((clientX - rect.left) / rect.width) * 100);
-}
-curtainStage.addEventListener('pointerdown', e => {
-  draggingCurtain = true;
-  curtainStage.setPointerCapture(e.pointerId);
-  updateCurtainFromClientX(e.clientX);
-});
-curtainStage.addEventListener('pointermove', e => { if (draggingCurtain) updateCurtainFromClientX(e.clientX); });
-curtainStage.addEventListener('pointerup', () => { draggingCurtain = false; });
-document.querySelectorAll('[data-curtain]').forEach(b => b.addEventListener('click', () => setCurtain(Number(b.dataset.curtain))));
-
-// ========== 4. Sticky Scrollytelling Walkthrough ==========
-const CHAPTER_MEDIA = [
-  [ ['主页水箱', 'screenshots/v418-01-home.png', '五十音主页 · 平片双流体水箱动态配平'],
-    ['五十音图谱', 'screenshots/v418-09-kana-table.png', '五十音 6 档熟练度全景图谱'] ],
-  [ ['双词书手选', 'screenshots/v418-02-vocab-books.png', '新标日 × 红宝书 N5–N1 自由手选工作室'],
-    ['双色单词桌', 'screenshots/v418-12-lesson-desk.png', '104 课教材要点总结卡与双色大字课桌'] ],
-  [ ['惠惠正面', 'screenshots/v418-03-card-front.png', '惠惠定制快刷正面 · 二次轻点进详情'],
-    ['有珠翻面', 'screenshots/v418-04-card-back.png', '久远寺有珠翻面核对 · NHK 声调与释义'] ],
-  [ ['词语顶卡', 'screenshots/v418-05-dict-top.png', '词语详卡顶卡 · 声调折线与常用例句'],
-    ['五部词典展开', 'screenshots/v418-05b-dict-expanded.png', '五部权威离线词典默认全展开'] ],
-  [ ['薄弱专练', 'screenshots/v418-11-weak-menu.png', '单词默写下拉菜单 · 第一行薄弱专练'],
-    ['默写速认', 'screenshots/v418-13-dictation-live.png', '单词默写 · 新词速认与听音核对'] ],
-  [ ['三形对照', 'screenshots/v418-08-kanji-detail.png', '汉字详卡 · 日文 / 简体 / 旧字三形对照'],
-    ['米字格手写', 'screenshots/v418-14-kanji-write.png', '零剧透语境默写 · 米字格描红手写画板'] ],
-  [ ['四维统计', 'screenshots/v418-10-stats.png', '四维学习统计大厅 · 打卡与三模块进度'],
-    ['深色护眼', 'screenshots/v418-06-kanji-dark.png', '夜间深色护眼主题 · 2,123 常用汉字'] ]
-];
-let curChap = 0, curSub = 0;
-const storyImg = document.getElementById('storyImg');
-const storyPhone = document.getElementById('storyPhone');
-const storySubtabs = document.getElementById('storySubtabs');
-const chapterEls = document.querySelectorAll('.chapter');
-
-function setStory(chapIdx, subIdx = 0) {
-  curChap = chapIdx; curSub = subIdx;
-  chapterEls.forEach((el, i) => el.classList.toggle('active', i === chapIdx));
-  const pair = CHAPTER_MEDIA[chapIdx];
-  const [label, src, cap] = pair[subIdx] || pair[0];
-  if (!storyImg.src.endsWith(src)) {
-    storyImg.classList.add('swapping');
-    setTimeout(() => {
-      storyImg.src = src;
-      storyImg.alt = cap;
-      storyPhone.dataset.zoom = src;
-      storyPhone.dataset.cap = cap;
-      storyImg.classList.remove('swapping');
-    }, 110);
-  }
-  storySubtabs.innerHTML = pair.map(([lbl], i) =>
-    `<button class="subtab ${i === subIdx ? 'on' : ''}" type="button" data-sub="${i}">${lbl}</button>`
-  ).join('');
-}
-chapterEls.forEach((el, idx) => el.addEventListener('click', () => setStory(idx, 0)));
-storySubtabs.addEventListener('click', e => {
-  const b = e.target.closest('[data-sub]');
-  if (b) setStory(curChap, Number(b.dataset.sub));
-});
-if ('IntersectionObserver' in window) {
-  const io = new IntersectionObserver(entries => {
-    for (const ent of entries) {
-      if (ent.isIntersecting) {
-        const idx = Number(ent.target.dataset.chap);
-        if (idx !== curChap) setStory(idx, 0);
+    /* Copy helper */
+    function copyText(txt, tip) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(txt).then(function () { showToast(tip || '已复制到剪贴板'); }).catch(function () { fallbackCopy(txt, tip); });
+      } else {
+        fallbackCopy(txt, tip);
       }
     }
-  }, { rootMargin: '-36% 0px -48% 0px', threshold: 0.1 });
-  chapterEls.forEach(el => io.observe(el));
-}
-
-// ========== 5. Horizontal Reel Controls ==========
-const reelTrack = document.getElementById('reelTrack');
-document.getElementById('reelPrev').addEventListener('click', () => reelTrack.scrollBy({ left: -460, behavior: 'smooth' }));
-document.getElementById('reelNext').addEventListener('click', () => reelTrack.scrollBy({ left: 460, behavior: 'smooth' }));
-
-// ========== 6. Mainland China Smart 16-Node Mirror Speed-Test ==========
-const RAW_APK = 'https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.1.8/NihongoMage-4.1.8-release.apk';
-const RAW_IPA = 'https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.1.8/NihongoMage-4.1.8-unsigned.ipa';
-const PROBE_FILE = 'https://raw.githubusercontent.com/nangongyuyou/kana-lyrics/main/version.json';
-
-const MIRROR_NODES = [
-  { id:'ghfast', label:'ghfast.top', tag:'大陆优选', prefix:'https://ghfast.top/', cors:true },
-  { id:'v6-gh-proxy', label:'v6.gh-proxy.org', tag:'双栈高速', prefix:'https://v6.gh-proxy.org/', cors:true },
-  { id:'gh-proxy-org', label:'gh-proxy.org', tag:'边缘加速', prefix:'https://gh-proxy.org/', cors:true },
-  { id:'gh-proxy-com', label:'gh-proxy.com', tag:'官方主站', prefix:'https://gh-proxy.com/', cors:true },
-  { id:'hk-gh-proxy', label:'hk.gh-proxy.com', tag:'香港专线', prefix:'https://hk.gh-proxy.com/', cors:true },
-  { id:'edgeone', label:'edgeone.gh-proxy.com', tag:'EdgeOne', prefix:'https://edgeone.gh-proxy.com/', cors:true },
-  { id:'cdn-gh-proxy', label:'cdn.gh-proxy.com', tag:'CDN 加速', prefix:'https://cdn.gh-proxy.com/', cors:true },
-  { id:'gh-nxnow', label:'gh.nxnow.top', tag:'大陆镜像', prefix:'https://gh.nxnow.top/', cors:true },
-  { id:'wget-la', label:'wget.la', tag:'大陆镜像', prefix:'https://wget.la/', cors:true },
-  { id:'tvv-tw', label:'tvv.tw', tag:'台港线路', prefix:'https://tvv.tw/', cors:true },
-  { id:'gh-dpik', label:'gh.dpik.top', tag:'大陆镜像', prefix:'https://gh.dpik.top/', cors:true },
-  { id:'geekertao', label:'ghfile.geekertao.top', tag:'大文件专线', prefix:'https://ghfile.geekertao.top/', cors:true },
-  { id:'ghproxy-net', label:'ghproxy.net', tag:'备用加速', prefix:'https://ghproxy.net/', cors:true },
-  { id:'githubproxy-cc', label:'githubproxy.cc', tag:'高速直下', prefix:'https://githubproxy.cc/', cors:false },
-  { id:'ghproxy-vip', label:'ghproxy.vip', tag:'备用直下', prefix:'https://ghproxy.vip/', cors:false },
-  { id:'direct', label:'GitHub 官方直连', tag:'海外 / 代理', prefix:'', cors:true }
-];
-
-let nodeResults = MIRROR_NODES.map(n => ({ ...n, ms: null, state: 'testing' }));
-let selectedNodeId = 'ghfast';
-let manualSelected = false;
-
-function currentNode() {
-  return nodeResults.find(n => n.id === selectedNodeId) || nodeResults[0];
-}
-function applySelectedNode() {
-  const n = currentNode();
-  const apkUrl = n.prefix + RAW_APK;
-  const ipaUrl = n.prefix + RAW_IPA;
-  document.querySelectorAll('.js-dl-apk').forEach(a => { a.href = apkUrl; });
-  document.querySelectorAll('.js-dl-ipa').forEach(a => { a.href = ipaUrl; });
-  document.getElementById('heroNodeName').textContent = n.label + (n.prefix ? '（镜像加速）' : '');
-  document.getElementById('heroNodeMs').textContent = n.ms != null ? n.ms + ' ms' : (n.state === 'testing' ? '测速中' : '可用');
-  document.getElementById('activeNodeLabel').textContent = `${n.label}${n.ms != null ? ' · ' + n.ms + ' ms' : ''}`;
-  renderMirrorGrid();
-}
-
-function renderMirrorGrid() {
-  const grid = document.getElementById('mirrorGrid');
-  grid.innerHTML = nodeResults.map(n => {
-    const dotCls = n.state === 'ok' ? (n.ms < 900 ? 'fast' : n.ms < 2400 ? 'mid' : 'slow')
-      : n.state === 'ready' ? 'mid' : n.state === 'fail' ? 'dead' : '';
-    const msTxt = n.state === 'testing' ? '测速中…'
-      : n.state === 'ok' ? n.ms + ' ms'
-      : n.state === 'ready' ? (n.ms ? n.ms + ' ms' : '直下备用')
-      : '超时';
-    const pct = n.ms != null ? Math.max(15, Math.min(100, Math.round(100 - (n.ms / 5000) * 82))) : (n.state === 'ready' ? 58 : 0);
-    return `
-      <button type="button" class="node-btn ${n.id === selectedNodeId ? 'selected' : ''}" data-pick-node="${n.id}">
-        <div class="node-row1">
-          <span class="node-name">${n.label}</span>
-          <span class="node-dot ${dotCls}"></span>
-        </div>
-        <div class="node-row2">
-          <span>${n.tag}</span>
-          <span class="node-ms">${msTxt}</span>
-        </div>
-        <div class="node-bar"><i style="width:${pct}%"></i></div>
-      </button>
-    `;
-  }).join('');
-}
-
-async function probeOne(node) {
-  const url = node.prefix + PROBE_FILE + '?_t=' + Date.now();
-  const ctrl = new AbortController();
-  const timer = setTimeout(() => ctrl.abort(), 7000);
-  const t0 = performance.now();
-  try {
-    if (node.cors) {
-      const resp = await fetch(url, { mode: 'cors', cache: 'no-store', signal: ctrl.signal });
-      if (!resp.ok) throw new Error('HTTP ' + resp.status);
-      const data = await resp.json();
-      if (!data || !data.version) throw new Error('bad json');
-      return { ms: Math.max(1, Math.round(performance.now() - t0)), state: 'ok' };
-    } else {
-      await fetch(url, { mode: 'no-cors', cache: 'no-store', signal: ctrl.signal });
-      return { ms: Math.max(1, Math.round(performance.now() - t0)), state: 'ready' };
+    function fallbackCopy(txt, tip) {
+      var ta = document.createElement('textarea');
+      ta.value = txt;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast(tip || '已复制到剪贴板'); } catch (e) {}
+      document.body.removeChild(ta);
     }
-  } catch {
-    return { ms: null, state: 'fail' };
-  } finally {
-    clearTimeout(timer);
-  }
-}
+    document.querySelectorAll('[data-copy]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        copyText(btn.getAttribute('data-copy'), '已复制');
+      });
+    });
 
-async function runSpeedTest() {
-  const btn = document.getElementById('retestBtn');
-  btn.disabled = true;
-  btn.textContent = '测速中…';
-  nodeResults = MIRROR_NODES.map(n => ({ ...n, ms: null, state: 'testing' }));
-  renderMirrorGrid();
+    /* Lightbox */
+    var lb = document.getElementById('lightbox');
+    var lbImg = document.getElementById('lbImg');
+    var lbCap = document.getElementById('lbCap');
+    function openLightbox(src, cap) {
+      lbImg.src = src;
+      lbCap.textContent = cap || '';
+      lb.hidden = false;
+      document.body.style.overflow = 'hidden';
+    }
+    function closeLightbox() {
+      lb.hidden = true;
+      document.body.style.overflow = '';
+    }
+    document.getElementById('lbClose').addEventListener('click', closeLightbox);
+    lb.addEventListener('click', function (e) { if (e.target === lb) closeLightbox(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !lb.hidden) closeLightbox(); });
+    document.querySelectorAll('[data-zoom]').forEach(function (el) {
+      el.addEventListener('click', function () {
+        openLightbox(el.getAttribute('data-zoom'), el.getAttribute('data-cap') || '');
+      });
+    });
 
-  let pickedAuto = false;
-  await Promise.all(nodeResults.map(async (node) => {
-    const res = await probeOne(node);
-    node.ms = res.ms;
-    node.state = res.state;
-    // Pick the first fast verified mirror/direct that replies so Hero updates immediately!
-    if (!manualSelected && !pickedAuto && res.state === 'ok') {
-      pickedAuto = true;
-      selectedNodeId = node.id;
-      applySelectedNode();
-    } else {
+    /* Mood Switcher (Syncs Hero Splash too!) */
+    var moodBtns = document.querySelectorAll('.mood-btn');
+    var heroSplashImg = document.getElementById('heroSplashImg');
+    var heroSplashBadge = document.getElementById('heroSplashBadge');
+    moodBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var m = btn.getAttribute('data-mood');
+        state.mood = m;
+        document.documentElement.setAttribute('data-mood', m);
+        moodBtns.forEach(function (b) { b.classList.toggle('active', b === btn); });
+        if (m === 'alice') {
+          heroSplashImg.src = 'screenshots/v418-splash-alice.png';
+          heroSplashBadge.textContent = '久远寺有珠开屏';
+        } else {
+          heroSplashImg.src = 'screenshots/v418-splash-megumin.png';
+          heroSplashBadge.textContent = '惠惠 8 帧开屏';
+        }
+      });
+    });
+
+    /* Hero 3-Phone Real Interactive Fan */
+    var fanPhones = Array.prototype.slice.call(document.querySelectorAll('.fan-phone'));
+    var fanTabs = Array.prototype.slice.call(document.querySelectorAll('.fan-tab[data-fan]'));
+    function setFanCenter(idx) {
+      state.fanCenter = idx;
+      var leftIdx = (idx + 2) % 3;
+      var rightIdx = (idx + 1) % 3;
+      fanPhones.forEach(function (p) {
+        var i = Number(p.getAttribute('data-idx'));
+        if (i === idx) p.setAttribute('data-pos', 'center');
+        else if (i === leftIdx) p.setAttribute('data-pos', 'left');
+        else p.setAttribute('data-pos', 'right');
+      });
+      fanTabs.forEach(function (t) {
+        t.classList.toggle('active', Number(t.getAttribute('data-fan')) === idx);
+      });
+    }
+    fanPhones.forEach(function (p) {
+      p.addEventListener('click', function () {
+        var i = Number(p.getAttribute('data-idx'));
+        if (i === state.fanCenter) {
+          var img = p.querySelector('img');
+          openLightbox(img.getAttribute('src'), p.getAttribute('data-cap'));
+        } else {
+          setFanCenter(i);
+        }
+      });
+    });
+    fanTabs.forEach(function (t) {
+      t.addEventListener('click', function () { setFanCenter(Number(t.getAttribute('data-fan'))); });
+    });
+    document.getElementById('heroZoomBtn').addEventListener('click', function () {
+      var cur = fanPhones[state.fanCenter];
+      openLightbox(cur.querySelector('img').getAttribute('src'), cur.getAttribute('data-cap'));
+    });
+
+    /* Craft Showcase A: Real Splash Curtain Compare */
+    var curtainBox = document.getElementById('curtainBox');
+    var curtainTop = document.getElementById('curtainTop');
+    var curtainDiv = document.getElementById('curtainDiv');
+    var curtainPills = document.querySelectorAll('[data-curtain]');
+    function setCurtain(pct) {
+      pct = Math.max(0, Math.min(100, pct));
+      curtainTop.style.clipPath = 'inset(0 ' + (100 - pct) + '% 0 0)';
+      curtainDiv.style.left = pct + '%';
+      curtainPills.forEach(function (p) {
+        p.classList.toggle('active', Number(p.getAttribute('data-curtain')) === Math.round(pct));
+      });
+    }
+    var dragging = false;
+    function updateCurtainFromX(clientX) {
+      var rect = curtainBox.getBoundingClientRect();
+      var pct = ((clientX - rect.left) / rect.width) * 100;
+      setCurtain(pct);
+    }
+    curtainBox.addEventListener('pointerdown', function (e) {
+      dragging = true;
+      curtainBox.setPointerCapture(e.pointerId);
+      updateCurtainFromX(e.clientX);
+    });
+    curtainBox.addEventListener('pointermove', function (e) {
+      if (dragging) updateCurtainFromX(e.clientX);
+    });
+    curtainBox.addEventListener('pointerup', function () { dragging = false; });
+    curtainPills.forEach(function (p) {
+      p.addEventListener('click', function () { setCurtain(Number(p.getAttribute('data-curtain'))); });
+    });
+
+    /* Craft Showcase B: Real Screenshot 3D Phone Flip */
+    var flipPhone = document.getElementById('flipPhone');
+    var flipFrontImg = document.getElementById('flipFrontImg');
+    var flipBackImg = document.getElementById('flipBackImg');
+    var flipToggleBtn = document.getElementById('flipToggleBtn');
+    var flipKanjiBtn = document.getElementById('flipKanjiBtn');
+    function toggleFlip() {
+      var isFlipped = flipPhone.classList.toggle('flipped');
+      flipToggleBtn.textContent = isFlipped ? '⇄ 翻回惠惠正面' : '⇄ 翻转看有珠背面';
+    }
+    flipPhone.addEventListener('click', toggleFlip);
+    flipPhone.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggleFlip(); }
+    });
+    flipToggleBtn.addEventListener('click', toggleFlip);
+    flipKanjiBtn.addEventListener('click', function () {
+      if (state.flipMode === 'vocab') {
+        state.flipMode = 'kanji';
+        flipFrontImg.src = 'screenshots/v418-07-kanji-card.png';
+        flipBackImg.src = 'screenshots/v418-08-kanji-detail.png';
+        flipPhone.classList.remove('flipped');
+        flipToggleBtn.textContent = '⇄ 翻转看三形详卡';
+        flipKanjiBtn.textContent = '切回单词卡框';
+        flipKanjiBtn.classList.add('active');
+      } else {
+        state.flipMode = 'vocab';
+        flipFrontImg.src = 'screenshots/v418-03-card-front.png';
+        flipBackImg.src = 'screenshots/v418-04-card-back.png';
+        flipPhone.classList.remove('flipped');
+        flipToggleBtn.textContent = '⇄ 翻转看有珠背面';
+        flipKanjiBtn.textContent = '看汉字惠惠框';
+        flipKanjiBtn.classList.remove('active');
+      }
+    });
+    document.getElementById('flipZoomBtn').addEventListener('click', function () {
+      var flipped = flipPhone.classList.contains('flipped');
+      var src = flipped ? flipBackImg.getAttribute('src') : flipFrontImg.getAttribute('src');
+      openLightbox(src, flipped ? '真机卡片翻面实拍' : '真机角色定制卡框正面实拍');
+    });
+
+    /* Core #2: Kana Live Phone Stage + Thumb Reach Overlay */
+    var KANA_MODES = {
+      home: {
+        title: '双流体水箱 · 一键开始刷',
+        img: 'screenshots/v418-01-home.png',
+        note: '水箱左右两股流体实时反映平假名与片假名熟练比例，点中间「▶ 开始刷」由多层 FSRS-5 自动分配下一题。点击手机图可放大。'
+      },
+      reinforce: {
+        title: '错题即刻强化 · 笔顺动画描红',
+        img: 'screenshots/v418-kana-reinforce.png',
+        note: '答错或点「忘了」立即进入不计分强化页：左下循环演示笔顺动画，中间手写板开描红跟写，右侧一键听音重写，练顺直接点底部「练好了，下一题」。'
+      },
+      hear: {
+        title: '听音选字 · 易混片假名对抗阵',
+        img: 'screenshots/v418-kana-hear.png',
+        note: '专把形态接近的片假名（シ/ツ、ヒ/ビ/ピ、チ/ジ 等）塞进同屏 4×4 大格子，底部「再听一遍 / 忘了，直接强化记忆」正好落在大拇指位。'
+      },
+      pair: {
+        title: '平片互转 · 大触控区直点',
+        img: 'screenshots/v418-kana-pair.png',
+        note: '给出平假名秒点对应片假名（或反向出题），整块大按钮不误触，专治认得平假名却被片假名拦住的痛点。'
+      },
+      chain: {
+        title: '听一串点出来 · 多拍语流连击',
+        img: 'screenshots/v418-kana-chain.png',
+        note: '连续播出一串假名，按顺序从 6×4 大盘面点进上方词槽，模拟真实日语连续读音节奏。'
+      },
+      write: {
+        title: '拼填 / 默写 / 看字选音（4 种输出）',
+        img: 'screenshots/v418-kana-tiles.png',
+        note: '假名拼填：按读音依次从 6×4 盘面拼出完整词，专门练促音、长音和拗音。',
+        subtabs: true
+      },
+      table: {
+        title: '6 档熟练度热力全景表',
+        img: 'screenshots/v418-09-kana-table.png',
+        note: '224 项清音、浊音、半浊音、拗音按六档熟练度实时着色，点任意假名都能直接回听和看详卡。'
+      }
+    };
+
+    var kanaPhoneImg = document.getElementById('kanaPhoneImg');
+    var kanaDockTitle = document.getElementById('kanaDockTitle');
+    var kanaDockNote = document.getElementById('kanaDockNote');
+    var kanaSubtabs = document.getElementById('kanaSubtabs');
+    var kanaPhoneScreen = document.getElementById('kanaPhoneScreen');
+    var drillBtns = document.querySelectorAll('#drillList .drill-item');
+
+    drillBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var key = btn.getAttribute('data-drill');
+        var cfg = KANA_MODES[key];
+        if (!cfg) return;
+        drillBtns.forEach(function (b) { b.classList.toggle('active', b === btn); });
+        kanaDockTitle.textContent = cfg.title;
+        kanaPhoneImg.src = cfg.img;
+        kanaDockNote.textContent = cfg.note;
+        kanaSubtabs.hidden = !cfg.subtabs;
+        if (cfg.subtabs) {
+          var subBtns = kanaSubtabs.querySelectorAll('.mini-pill');
+          subBtns.forEach(function (sb, i) { sb.classList.toggle('active', i === 0); });
+        }
+      });
+    });
+
+    kanaSubtabs.querySelectorAll('.mini-pill').forEach(function (sb) {
+      sb.addEventListener('click', function () {
+        kanaSubtabs.querySelectorAll('.mini-pill').forEach(function (x) { x.classList.toggle('active', x === sb); });
+        kanaPhoneImg.src = sb.getAttribute('data-subimg');
+        kanaDockNote.textContent = sb.getAttribute('data-subnote');
+      });
+    });
+
+    kanaPhoneScreen.addEventListener('click', function () {
+      openLightbox(kanaPhoneImg.getAttribute('src'), kanaDockTitle.textContent);
+    });
+
+    var thumbToggle = document.getElementById('thumbToggle');
+    thumbToggle.addEventListener('click', function () {
+      var on = kanaPhoneScreen.classList.toggle('show-thumb');
+      thumbToggle.classList.toggle('on', on);
+      thumbToggle.textContent = on ? '👍 隐藏拇指热区' : '👍 显示拇指热区';
+    });
+
+    /* Core #3: Vocab Secondary Showcase */
+    var VOCAB_MODES = {
+      books: {
+        title: '新标日 × 红宝书 · 自由手选清单',
+        img: 'screenshots/v418-02-vocab-books.png',
+        note: '新标日 104 课与红宝书 N5–N1 144 课任选，支持整课替换或逐词勾选，上方直接看到已学、待巩固与熟练数量。'
+      },
+      desk: {
+        title: '104 课双色大字单词桌 · 教材要点',
+        img: 'screenshots/v418-12-lesson-desk.png',
+        note: '进课自带当课要点总结卡，大字号分色区分读音和词义，随手点一下就播离线语音。'
+      },
+      dict: {
+        title: '五部离线词典 · 进页直接全展开',
+        img: 'screenshots/v418-05b-dict-expanded.png',
+        note: '大辞泉二版、大辞林四版、明鏡三版、小学馆日中、MOJi辞书按来源分块，进页默认全展开，免得反复点折叠。',
+        subtabs: true
+      },
+      weak: {
+        title: '薄弱词专练 · 打字 / 纸写不卡题',
+        img: 'screenshots/v418-11-weak-menu.png',
+        note: '默写下拉第一行勾选「薄弱词专练」，专捞记忆不稳的词强化；打字与纸写模式随手切换。'
+      }
+    };
+
+    var vocabPhoneImg = document.getElementById('vocabPhoneImg');
+    var vocabDockTitle = document.getElementById('vocabDockTitle');
+    var vocabDockNote = document.getElementById('vocabDockNote');
+    var vocabSubtabs = document.getElementById('vocabSubtabs');
+    var vocabBtns = document.querySelectorAll('#vocabTabs .vtab');
+
+    vocabBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var key = btn.getAttribute('data-vocab');
+        var cfg = VOCAB_MODES[key];
+        if (!cfg) return;
+        vocabBtns.forEach(function (b) { b.classList.toggle('active', b === btn); });
+        vocabDockTitle.textContent = cfg.title;
+        vocabPhoneImg.src = cfg.img;
+        vocabDockNote.textContent = cfg.note;
+        vocabSubtabs.hidden = !cfg.subtabs;
+        if (cfg.subtabs) {
+          vocabSubtabs.querySelectorAll('.mini-pill').forEach(function (sb, i) { sb.classList.toggle('active', i === 0); });
+        }
+      });
+    });
+
+    vocabSubtabs.querySelectorAll('.mini-pill').forEach(function (sb) {
+      sb.addEventListener('click', function () {
+        vocabSubtabs.querySelectorAll('.mini-pill').forEach(function (x) { x.classList.toggle('active', x === sb); });
+        vocabPhoneImg.src = sb.getAttribute('data-vsubimg');
+        vocabDockNote.textContent = sb.getAttribute('data-vsubnote');
+      });
+    });
+
+    document.getElementById('vocabPhoneScreen').addEventListener('click', function () {
+      openLightbox(vocabPhoneImg.getAttribute('src'), vocabDockTitle.textContent);
+    });
+
+    /* Curated Mirror Engine: Staggered Batch Probing + Prominent Manual Latency Test */
+    var mirrorGrid = document.getElementById('mirrorGrid');
+    var mirrorStatus = document.getElementById('mirrorStatus');
+    var mirrorProgBar = document.getElementById('mirrorProgBar');
+    var manualTestBtn = document.getElementById('manualTestBtn');
+    var heroMirrorName = document.getElementById('heroMirrorName');
+    var heroMirrorMs = document.getElementById('heroMirrorMs');
+    var heroApkBtn = document.getElementById('heroApkBtn');
+    var heroIpaBtn = document.getElementById('heroIpaBtn');
+    var dlApkBtn = document.getElementById('dlApkBtn');
+    var dlIpaBtn = document.getElementById('dlIpaBtn');
+
+    function getMirror(id) {
+      for (var i = 0; i < MIRRORS.length; i++) {
+        if (MIRRORS[i].id === id) return MIRRORS[i];
+      }
+      return MIRRORS[0];
+    }
+
+    function buildUrl(prefix, raw) {
+      return prefix ? (prefix + raw) : raw;
+    }
+
+    function applySelectedMirror(id, notify) {
+      var m = getMirror(id);
+      state.selectedId = m.id;
+      var apkUrl = buildUrl(m.prefix, APK_RAW);
+      var ipaUrl = buildUrl(m.prefix, IPA_RAW);
+      heroApkBtn.href = apkUrl;
+      dlApkBtn.href = apkUrl;
+      heroIpaBtn.href = ipaUrl;
+      dlIpaBtn.href = ipaUrl;
+      heroMirrorName.textContent = m.host;
+      var r = state.results[m.id];
+      if (r && r.status === 'ok') {
+        heroMirrorMs.textContent = r.ms + ' ms';
+        heroMirrorMs.className = 'ms-pill' + (r.ms < 1200 ? '' : (r.ms < 2800 ? ' warn' : ' bad'));
+      } else if (r && r.status === 'testing') {
+        heroMirrorMs.textContent = '测速中…';
+        heroMirrorMs.className = 'ms-pill';
+      } else if (r && r.status === 'fail') {
+        heroMirrorMs.textContent = '超时';
+        heroMirrorMs.className = 'ms-pill bad';
+      } else {
+        heroMirrorMs.textContent = '就绪';
+        heroMirrorMs.className = 'ms-pill';
+      }
+      renderMirrorGrid();
+      if (notify) showToast('已切换到：' + m.host);
+    }
+
+    document.getElementById('copyApkBtn').addEventListener('click', function () {
+      var m = getMirror(state.selectedId);
+      copyText(buildUrl(m.prefix, APK_RAW), '已复制 APK 加速链接（' + m.host + '）');
+    });
+    document.getElementById('copyIpaBtn').addEventListener('click', function () {
+      var m = getMirror(state.selectedId);
+      copyText(buildUrl(m.prefix, IPA_RAW), '已复制 IPA 加速链接（' + m.host + '）');
+    });
+
+    function renderMirrorGrid() {
+      var html = '';
+      for (var i = 0; i < MIRRORS.length; i++) {
+        var m = MIRRORS[i];
+        var r = state.results[m.id] || { status: 'idle', ms: null };
+        var sel = m.id === state.selectedId ? ' selected' : '';
+        var dotCls = 'dot';
+        var msTxt = '待测速';
+        var barW = 0;
+        var barCls = '';
+        if (r.status === 'testing') {
+          dotCls = 'dot testing';
+          msTxt = '测速中…';
+          barW = 35;
+        } else if (r.status === 'ok') {
+          msTxt = r.ms + ' ms';
+          if (r.ms < 1200) { dotCls = 'dot fast'; barW = Math.max(28, Math.round(100 - r.ms / 18)); }
+          else if (r.ms < 2800) { dotCls = 'dot mid'; barCls = 'mid'; barW = Math.max(22, Math.round(78 - r.ms / 50)); }
+          else { dotCls = 'dot slow'; barCls = 'slow'; barW = 20; }
+        } else if (r.status === 'fail') {
+          dotCls = 'dot';
+          msTxt = '超时 / 不可达';
+          barW = 0;
+        }
+        html +=
+          '<div class="mnode' + sel + '" data-mid="' + m.id + '" role="button" tabindex="0">' +
+            '<div class="mnode-top">' +
+              '<span class="mnode-host">' + m.host + '</span>' +
+              '<span class="mnode-right">' +
+                '<button class="mnode-ping" type="button" data-ping="' + m.id + '" title="单独重测该节点延迟">单测</button>' +
+                '<span class="' + dotCls + '"></span>' +
+              '</span>' +
+            '</div>' +
+            '<div class="mnode-mid">' +
+              '<span>' + m.tag + '</span>' +
+              '<span class="mnode-ms">' + msTxt + '</span>' +
+            '</div>' +
+            '<div class="mnode-bar"><i class="' + barCls + '" style="width:' + barW + '%"></i></div>' +
+          '</div>';
+      }
+      mirrorGrid.innerHTML = html;
+
+      mirrorGrid.querySelectorAll('.mnode').forEach(function (card) {
+        card.addEventListener('click', function (e) {
+          if (e.target && e.target.getAttribute('data-ping')) return;
+          applySelectedMirror(card.getAttribute('data-mid'), true);
+        });
+      });
+      mirrorGrid.querySelectorAll('[data-ping]').forEach(function (btn) {
+        btn.addEventListener('click', function (e) {
+          e.stopPropagation();
+          var id = btn.getAttribute('data-ping');
+          probeSingle(getMirror(id)).then(function () {
+            if (state.selectedId === id) applySelectedMirror(id, false);
+            else renderMirrorGrid();
+            var r = state.results[id];
+            showToast(getMirror(id).host + (r.status === 'ok' ? ('：' + r.ms + ' ms') : '：超时'));
+          });
+        });
+      });
+    }
+
+    /* Probe a single node cleanly with 6500ms timeout (CORS check for CORS nodes, no-cors RTT for direct-download mirrors) */
+    function probeSingle(m) {
+      state.results[m.id] = { status: 'testing', ms: null };
+      renderMirrorGrid();
+      var url = buildUrl(m.prefix, PROBE_RAW) + '?_t=' + Date.now() + '_' + Math.floor(Math.random() * 10000);
+      var ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+      var timer = setTimeout(function () { if (ctrl) ctrl.abort(); }, 8500);
+      var t0 = performance.now();
+      var opts = {
+        method: 'GET',
+        cache: 'no-store',
+        mode: m.cors ? 'cors' : 'no-cors',
+        signal: ctrl ? ctrl.signal : undefined
+      };
+      return fetch(url, opts).then(function (res) {
+        clearTimeout(timer);
+        var ms = Math.max(15, Math.round(performance.now() - t0));
+        if (!m.cors) {
+          state.results[m.id] = { status: 'ok', ms: ms };
+          return;
+        }
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.text().then(function (txt) {
+          if (txt.indexOf('"version"') === -1) throw new Error('bad payload');
+          state.results[m.id] = { status: 'ok', ms: ms };
+        });
+      }).catch(function () {
+        clearTimeout(timer);
+        state.results[m.id] = { status: 'fail', ms: null };
+      });
+    }
+
+    function sortMirrorsByLatency() {
+      MIRRORS.sort(function (a, b) {
+        var ra = state.results[a.id];
+        var rb = state.results[b.id];
+        var aOk = ra && ra.status === 'ok';
+        var bOk = rb && rb.status === 'ok';
+        if (aOk && !bOk) return -1;
+        if (!aOk && bOk) return 1;
+        if (aOk && bOk) return ra.ms - rb.ms;
+        return 0;
+      });
       renderMirrorGrid();
     }
-  }));
 
-  // Sort: verified ok (fastest first) -> ready -> fail
-  const rank = s => s === 'ok' ? 0 : s === 'ready' ? 1 : 2;
-  nodeResults.sort((a, b) => rank(a.state) - rank(b.state) || (a.ms ?? 99999) - (b.ms ?? 99999));
-
-  if (!manualSelected) {
-    // Prefer fastest CN mirror unless Direct is super fast (<550ms) and beats mirrors
-    const direct = nodeResults.find(n => n.id === 'direct' && n.state === 'ok');
-    const bestMirror = nodeResults.find(n => n.prefix && n.state === 'ok');
-    const bestReady = nodeResults.find(n => n.state === 'ready');
-    if (direct && (!bestMirror || (direct.ms <= 550 && direct.ms <= bestMirror.ms))) {
-      selectedNodeId = direct.id;
-    } else if (bestMirror) {
-      selectedNodeId = bestMirror.id;
-    } else if (bestReady) {
-      selectedNodeId = bestReady.id;
+    function pickBestMirror(notify) {
+      var bestCn = null;
+      var bestAny = null;
+      for (var i = 0; i < MIRRORS.length; i++) {
+        var m = MIRRORS[i];
+        var r = state.results[m.id];
+        if (!r || r.status !== 'ok') continue;
+        if (!bestAny || r.ms < state.results[bestAny.id].ms) bestAny = m;
+        if (m.cn && (!bestCn || r.ms < state.results[bestCn.id].ms)) bestCn = m;
+      }
+      var chosen = bestCn || bestAny;
+      if (!chosen) {
+        if (notify) showToast('暂无可用节点，请点击手动测试延迟');
+        return null;
+      }
+      /* If user is overseas / on fast proxy (GitHub Direct < 400ms and 2x faster than best CN), pick Direct */
+      if (bestAny && !bestAny.cn && bestCn) {
+        var dMs = state.results[bestAny.id].ms;
+        var cMs = state.results[bestCn.id].ms;
+        if (dMs < 400 && dMs * 2 < cMs) chosen = bestAny;
+      }
+      applySelectedMirror(chosen.id, notify);
+      return chosen;
     }
-  }
 
-  const okCount = nodeResults.filter(n => n.state === 'ok' || n.state === 'ready').length;
-  document.getElementById('mirrorSummary').textContent =
-    `测速完成：${okCount} / ${nodeResults.length} 条线路可用，已自动选中当前最快节点；也可点下方任意节点手动切换。`;
-  btn.disabled = false;
-  btn.textContent = '↻ 重新测速全部节点';
-  applySelectedNode();
-}
+    /* Staggered concurrency queue (4 at a time) so domestic browsers don't choke & false-timeout */
+    function runFullLatencyTest(isManual) {
+      if (state.testingAll) return;
+      state.testingAll = true;
+      manualTestBtn.disabled = true;
+      manualTestBtn.textContent = '⏳ 测速中 0/' + MIRRORS.length;
+      mirrorStatus.textContent = '正在分批实测 ' + MIRRORS.length + ' 条精选线路（每批 4 条并发，测完自动锁定最快线路）…';
+      mirrorProgBar.style.width = '6%';
 
-document.getElementById('mirrorGrid').addEventListener('click', e => {
-  const b = e.target.closest('[data-pick-node]');
-  if (!b) return;
-  manualSelected = true;
-  selectedNodeId = b.dataset.pickNode;
-  applySelectedNode();
-});
-document.getElementById('retestBtn').addEventListener('click', () => { manualSelected = false; runSpeedTest(); });
-document.getElementById('copyApkLink').addEventListener('click', e => copyText(currentNode().prefix + RAW_APK, e.currentTarget));
-document.getElementById('copyIpaLink').addEventListener('click', e => copyText(currentNode().prefix + RAW_IPA, e.currentTarget));
+      var queue = MIRRORS.slice();
+      var done = 0;
+      var total = queue.length;
+      var CONCURRENCY = 4;
 
-// ========== 7. Lightbox & Clipboard ==========
-const lb = document.getElementById('lightbox');
-const lbImg = document.getElementById('lbImg');
-const lbCap = document.getElementById('lbCap');
-function openLightbox(src, cap) {
-  lbImg.src = src; lbCap.textContent = cap || ''; lb.classList.add('open');
-}
-function copyText(text, btn) {
-  navigator.clipboard?.writeText(text).then(() => {
-    const old = btn.textContent;
-    btn.textContent = '已复制 ✓';
-    setTimeout(() => { btn.textContent = old; }, 1600);
-  });
-}
-document.addEventListener('click', e => {
-  const z = e.target.closest('[data-zoom]');
-  if (z) { openLightbox(z.dataset.zoom, z.dataset.cap); return; }
-  const c = e.target.closest('[data-copy]');
-  if (c) copyText(c.dataset.copy, c);
-});
-document.getElementById('lbClose').addEventListener('click', () => lb.classList.remove('open'));
-lb.addEventListener('click', e => { if (e.target === lb) lb.classList.remove('open'); });
-document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('open'); });
+      function next() {
+        if (!queue.length) return Promise.resolve();
+        var item = queue.shift();
+        return probeSingle(item).then(function () {
+          done++;
+          var pct = Math.round((done / total) * 100);
+          mirrorProgBar.style.width = pct + '%';
+          manualTestBtn.textContent = '⏳ 测速中 ' + done + '/' + total;
+          renderMirrorGrid();
+          return next();
+        });
+      }
 
-// Boot
-renderCard();
-applySelectedNode();
-runSpeedTest();
-</script>
+      var workers = [];
+      for (var w = 0; w < CONCURRENCY; w++) workers.push(next());
+
+      Promise.all(workers).then(function () {
+        state.testingAll = false;
+        manualTestBtn.disabled = false;
+        manualTestBtn.textContent = '⚡ 手动测试延迟';
+        sortMirrorsByLatency();
+        var okCount = MIRRORS.filter(function (m) { return state.results[m.id] && state.results[m.id].status === 'ok'; }).length;
+        var chosen = pickBestMirror(false);
+        if (chosen) {
+          var ms = state.results[chosen.id].ms;
+          mirrorStatus.textContent = '测速完成：' + okCount + ' / ' + total + ' 条线路可用，已自动切至 ' + chosen.host + '（' + ms + ' ms）；也可点任意卡片切换或点「单测」复测。';
+          if (isManual) showToast('手动测速完成：最快 ' + chosen.host + ' (' + ms + ' ms)');
+        } else {
+          mirrorStatus.textContent = '测速未能连上外部节点，请检查网络后点「⚡ 手动测试延迟」重试。';
+          if (isManual) showToast('测速超时，请稍后重试');
+        }
+      });
+    }
+
+    manualTestBtn.addEventListener('click', function () { runFullLatencyTest(true); });
+    document.getElementById('pickFastBtn').addEventListener('click', function () { pickBestMirror(true); });
+    document.getElementById('sortMirrorBtn').addEventListener('click', function () {
+      sortMirrorsByLatency();
+      showToast('已按实测延迟由快到慢排序');
+    });
+
+    /* Initial render + auto test */
+    renderMirrorGrid();
+    applySelectedMirror('idayer', false);
+    runFullLatencyTest(false);
+  })();
+  </script>
 </body>
 </html>

@@ -21,19 +21,17 @@
     }
   },
   "mirrors": [
-    "https://ghfast.top/",
-    "https://v6.gh-proxy.org/",
+    "https://gh.idayer.com/",
     "https://gh-proxy.org/",
+    "https://ghfast.top/",
     "https://gh-proxy.com/",
-    "https://hk.gh-proxy.com/",
     "https://edgeone.gh-proxy.com/",
+    "https://gh.dpik.top/",
     "https://cdn.gh-proxy.com/",
     "https://gh.nxnow.top/",
-    "https://wget.la/",
-    "https://tvv.tw/",
-    "https://gh.dpik.top/",
+    "https://gh.qninq.cn/",
+    "https://v6.gh-proxy.org/",
     "https://ghfile.geekertao.top/",
-    "https://ghproxy.net/",
     "https://githubproxy.cc/",
     "https://ghproxy.vip/"
   ]
