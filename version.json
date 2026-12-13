@@ -1,0 +1,31 @@
+{
+  "version": "4.1.8",
+  "tag_name": "v4.1.8",
+  "build": 153,
+  "notes": [
+    "两次轻点卡片可查看答案和详情，词典默认展开",
+    "单词、汉字统一手选练习，支持整课替换和逐项增减",
+    "快刷与默写自动穿插新内容和复习，默写新增薄弱专练",
+    "修复学新上限及提示缺失导致的停题，词典按五个来源展示"
+  ],
+  "assets": {
+    "apk": {
+      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.1.8/NihongoMage-4.1.8-release.apk",
+      "size": 209866807,
+      "sha256": "383b4e522d1bccf95e61fdd9f19e057e00dc4b59c11109ca62c75e4bd383a1c0"
+    },
+    "ipa": {
+      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.1.8/NihongoMage-4.1.8-unsigned.ipa",
+      "size": 297547023,
+      "sha256": "f438e6b762ecb0690a72682c5fc3f81230af2b97dd2fc6b4a84f3a6f01b89ce9"
+    }
+  },
+  "mirrors": [
+    "https://ghfast.top/",
+    "https://gh-proxy.org/",
+    "https://gh-proxy.com/",
+    "https://hk.gh-proxy.com/",
+    "https://edgeone.gh-proxy.com/",
+    "https://cdn.gh-proxy.com/"
+  ]
+}
