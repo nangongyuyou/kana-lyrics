@@ -16,6 +16,8 @@
   &nbsp;·&nbsp;
   <a href="https://github.com/nangongyuyou/kana-lyrics/releases/tag/v4.1.8"><b>📦 v4.1.8 发布页</b></a>
   &nbsp;·&nbsp;
+  <a href="CHANGELOG.md"><b>📜 历史更新日志（v1.0–v4.1.8）</b></a>
+  &nbsp;·&nbsp;
   <a href="http://qm.qq.com/cgi-bin/qm/qr?_wv=1027&k=sKP5xRbFa8Vabqyzh5Vinwp6Oa30SdL3&authKey=bkZi51mqxj5ga%2FE2S%2FklSCovzVOF0y9peEf0hz1rr44z7qv4eVXsfLDPjTS3HEau&noverify=0&group_code=231071190"><b>💬 QQ 群 231071190</b></a>
 </p>
 
