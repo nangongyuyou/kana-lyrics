@@ -87,7 +87,7 @@ body {
   transition: background-color 0.28s ease, color 0.28s ease;
   -webkit-font-smoothing: antialiased;
 }
-img { display: block; max-width: 100%; }
+img { display: block; max-width: 100%; height: auto; }
 a { color: inherit; text-decoration: none; }
 button { font-family: inherit; cursor: pointer; border: 0; background: none; color: inherit; }
 
@@ -507,9 +507,11 @@ html[data-mood="night"] .nd-link.quark .nd-ico { background: rgba(91, 107, 255, 
 }
 .fan-phone img {
   width: 100%;
+  height: auto;
   aspect-ratio: 640 / 1385;
   object-fit: cover;
   border-radius: 29px;
+  background: #f5efe6;
   display: block;
 }
 .fan-phone[data-pos="center"] {
@@ -1205,6 +1207,7 @@ html[data-mood="night"] .nd-link.quark .nd-ico { background: rgba(91, 107, 255, 
 }
 .more-shot img {
   width: 100%;
+  height: auto;
   aspect-ratio: 640 / 1180;
   object-fit: cover;
   object-position: top;
