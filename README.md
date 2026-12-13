@@ -118,6 +118,7 @@
 
 > **推荐直接打开官网测速下载页：👉 [https://nangongyuyou.github.io/kana-lyrics/#mirrors](https://nangongyuyou.github.io/kana-lyrics/#mirrors)**
 > 内置 **12 条精选实测线路**，同时实测**真实下载速度（MB/s）与连接延迟（ms）**，自动切到实测下载最快的节点，也可点 **「⚡ 手动测速（速度 + 延迟）」** 随时复测并自由切换。
+> **国内网盘分流**：[百度网盘（提取码 1234）](https://pan.baidu.com/s/1_aXN8BB0ef_FYYsr_e4v1g?pwd=1234) ｜ [夸克网盘](https://pan.quark.cn/s/84048a190772)
 
 ### 精选高速直链（按实测下载速度优先排序）
 

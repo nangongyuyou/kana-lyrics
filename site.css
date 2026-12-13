@@ -337,8 +337,77 @@ button { font-family: inherit; cursor: pointer; border: 0; background: none; col
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
-  margin-bottom: 20px;
+  margin-bottom: 12px;
 }
+
+/* Hero Netdisk One-Click Row */
+.hero-netdisk {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  max-width: 504px;
+  margin-bottom: 18px;
+}
+.nd-link {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 10px 13px;
+  border-radius: 14px;
+  background: var(--surface);
+  border: 1.5px solid var(--line);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.16s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+  min-width: 0;
+}
+.nd-link:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+.nd-link.baidu:hover { border-color: #06a7ff; }
+.nd-link.quark:hover { border-color: #5b6bff; }
+.nd-ico {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.nd-ico svg { width: 19px; height: 19px; }
+.nd-link.baidu .nd-ico { background: rgba(6, 167, 255, 0.12); color: #0593e6; }
+.nd-link.quark .nd-ico { background: rgba(91, 107, 255, 0.13); color: #5060f5; }
+html[data-mood="night"] .nd-link.baidu .nd-ico { background: rgba(6, 167, 255, 0.20); color: #4cc2ff; }
+html[data-mood="night"] .nd-link.quark .nd-ico { background: rgba(91, 107, 255, 0.22); color: #8c98ff; }
+.nd-body {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  flex: 1 1 auto;
+}
+.nd-body strong {
+  font-size: 13.5px;
+  font-weight: 800;
+  color: var(--ink);
+  line-height: 1.25;
+}
+.nd-body span {
+  font-size: 11.5px;
+  color: var(--ink-3);
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.nd-arr {
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--ink-3);
+  flex-shrink: 0;
+  transition: transform 0.16s ease, color 0.16s ease;
+}
+.nd-link:hover .nd-arr { transform: translate(2px, -2px); color: var(--ink); }
 .btn {
   display: inline-flex;
   align-items: center;
@@ -1522,6 +1591,7 @@ footer {
   .drill-list { grid-template-columns: 1fr; }
   .vocab-facts { grid-template-columns: 1fr; }
   .dl-actions { grid-template-columns: 1fr; }
+  .hero-netdisk { grid-template-columns: 1fr; max-width: 100%; }
   .more-grid { grid-template-columns: 1fr; }
   .mirror-box, .craft-panel, .dl-card { padding: 18px; }
   .btn-test { width: 100%; justify-content: center; }
