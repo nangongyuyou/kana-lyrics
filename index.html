@@ -6,7 +6,14 @@
   <title>日语魔法使 v4.1.8 — 定制美术、单手大拇指交互与多层特调 FSRS-5 假名单词训练</title>
   <meta name="description" content="日语魔法使 v4.1.8（Android / iOS 离线直装）：定制角色美术与手机单手交互，多层特调 FSRS-5 假名一键动态多题型训练，配套新标日与红宝书 19,771 词、五部离线词典和 2,123 常用汉字。">
   <link rel="icon" href="screenshots/app-icon-256.png?v=418" type="image/png">
-  <link rel="stylesheet" href="site.css?v=418-8">
+  <link rel="stylesheet" href="site.css?v=418-9">
+  <script>
+    if (location.hash === '#mirrors') {
+      if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+      history.replaceState(null, '', location.pathname + location.search);
+      window.scrollTo(0, 0);
+    }
+  </script>
 </head>
 <body>
 
@@ -1347,6 +1354,19 @@
     sortLatencyBtn.addEventListener('click', function () {
       sortMirrors('latency');
       showToast('已按实测连接延迟由低到高排序');
+    });
+
+    /* Smooth in-page anchor navigation without polluting location.hash */
+    document.querySelectorAll('a[href^="#"]').forEach(function (link) {
+      link.addEventListener('click', function (e) {
+        var href = link.getAttribute('href');
+        if (!href || href.length < 2) return;
+        var target = document.getElementById(href.slice(1));
+        if (!target) return;
+        e.preventDefault();
+        if (href === '#top') window.scrollTo({ top: 0, behavior: 'smooth' });
+        else target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
     });
 
     /* Initial render + auto speed & latency test */

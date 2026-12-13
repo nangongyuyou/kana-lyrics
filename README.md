@@ -8,7 +8,7 @@
 
 `v4.1.8 (Build 153)` · Android & iOS 全离线直装 · 零登录 · 零广告
 
-[![官网与镜像测速](https://img.shields.io/badge/%E5%AE%98%E7%BD%91%E4%B8%8E%E9%95%9C%E5%83%8F%E6%B5%8B%E9%80%9F-v4.1.8-DE5D3C?style=for-the-badge)](https://nangongyuyou.github.io/kana-lyrics/#mirrors)
+[![官网与镜像测速](https://img.shields.io/badge/%E5%AE%98%E7%BD%91%E4%B8%8E%E9%95%9C%E5%83%8F%E6%B5%8B%E9%80%9F-v4.1.8-DE5D3C?style=for-the-badge)](https://nangongyuyou.github.io/kana-lyrics/)
 [![Android APK](https://img.shields.io/badge/Android_APK-200.1_MB-247B6A?style=for-the-badge)](https://gh-proxy.com/https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.1.8/NihongoMage-4.1.8-release.apk)
 [![iOS IPA](https://img.shields.io/badge/iOS_IPA-283.8_MB-2E5A88?style=for-the-badge)](https://gh-proxy.com/https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.1.8/NihongoMage-4.1.8-unsigned.ipa)
 [![QQ 交流群](https://img.shields.io/badge/QQ_%E4%BA%A4%E6%B5%81%E7%BE%A4-231071190-555555?style=for-the-badge)](http://qm.qq.com/cgi-bin/qm/qr?_wv=1027&k=sKP5xRbFa8Vabqyzh5Vinwp6Oa30SdL3&authKey=bkZi51mqxj5ga%2FE2S%2FklSCovzVOF0y9peEf0hz1rr44z7qv4eVXsfLDPjTS3HEau&noverify=0&group_code=231071190)
@@ -116,7 +116,7 @@
 
 ## 下载安装 · v4.1.8 (Build 153)
 
-> **推荐直接打开官网测速下载页：👉 [https://nangongyuyou.github.io/kana-lyrics/#mirrors](https://nangongyuyou.github.io/kana-lyrics/#mirrors)**
+> **推荐直接打开官网介绍与测速下载页：👉 [https://nangongyuyou.github.io/kana-lyrics/](https://nangongyuyou.github.io/kana-lyrics/)**
 > 内置 **12 条精选实测线路**，同时实测**真实下载速度（MB/s）与连接延迟（ms）**，自动切到实测下载最快的节点，也可点 **「⚡ 手动测速（速度 + 延迟）」** 随时复测并自由切换。
 > **国内网盘分流**：[百度网盘（提取码 1234）](https://pan.baidu.com/s/1_aXN8BB0ef_FYYsr_e4v1g?pwd=1234) ｜ [夸克网盘](https://pan.quark.cn/s/84048a190772)
 
@@ -132,7 +132,7 @@
 | **`v6.gh-proxy.org`** | 双栈高速 | [下载 APK](https://v6.gh-proxy.org/https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.1.8/NihongoMage-4.1.8-release.apk) | [下载 IPA](https://v6.gh-proxy.org/https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.1.8/NihongoMage-4.1.8-unsigned.ipa) |
 | **GitHub 官方直连** | 海外 / 代理 | [下载 APK](https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.1.8/NihongoMage-4.1.8-release.apk) | [下载 IPA](https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.1.8/NihongoMage-4.1.8-unsigned.ipa) |
 
-> 更多精选节点（`gh.nxnow.top`、`githubproxy.cc`、`gh.idayer.com`、`gh.qninq.cn`、`ghproxy.vip`）见 [测速下载页](https://nangongyuyou.github.io/kana-lyrics/#mirrors)。
+> 更多精选节点（`gh.nxnow.top`、`githubproxy.cc`、`gh.idayer.com`、`gh.qninq.cn`、`ghproxy.vip`）见 [官网测速下载页](https://nangongyuyou.github.io/kana-lyrics/)。
 
 - **Android 7.0+**：直接安装正式签名 APK；后续新版本可直接在 App 内测速直更。
 - **iOS**：未签名 IPA 与 Android 同日同步，支持 **TrollStore（巨魔）** 永久安装，或 **SideStore / AltStore / Sideloadly / 轻松签** 自签安装。

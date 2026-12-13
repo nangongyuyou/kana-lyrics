@@ -1308,6 +1308,7 @@ html[data-mood="night"] .nd-link.quark .nd-ico { background: rgba(91, 107, 255, 
   padding: 28px 30px;
   box-shadow: var(--shadow-md);
   scroll-margin-top: 84px;
+  overflow-anchor: none;
 }
 .mirror-head {
   display: flex;
