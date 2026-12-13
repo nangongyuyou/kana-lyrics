@@ -22,10 +22,19 @@
   },
   "mirrors": [
     "https://ghfast.top/",
+    "https://v6.gh-proxy.org/",
     "https://gh-proxy.org/",
     "https://gh-proxy.com/",
     "https://hk.gh-proxy.com/",
     "https://edgeone.gh-proxy.com/",
-    "https://cdn.gh-proxy.com/"
+    "https://cdn.gh-proxy.com/",
+    "https://gh.nxnow.top/",
+    "https://wget.la/",
+    "https://tvv.tw/",
+    "https://gh.dpik.top/",
+    "https://ghfile.geekertao.top/",
+    "https://ghproxy.net/",
+    "https://githubproxy.cc/",
+    "https://ghproxy.vip/"
   ]
 }
