@@ -1,23 +1,39 @@
 {
-  "version": "4.1.8",
-  "tag_name": "v4.1.8",
-  "build": 153,
+  "version": "4.2.0",
+  "tag_name": "v4.2.0",
+  "build": 154,
+  "hero": "所有用户请更新到 4.2.0，此版本基本为最终版且之后很少进行更新。",
   "notes": [
-    "新增红宝书 N5–N1（10,654 词），总词库扩至 19,771 词、离线语音增至 34,527 条、常用汉字扩至 2,123 字",
-    "内置五部权威离线辞典原文（大辞泉、大辞林、明镜、三省堂等），详情页默认展开可读",
-    "上线惠惠与有珠定制快刷卡框；卡片点一下看答案、再点一下直达详情，修复假名闪认触摸误触发",
-    "单词与汉字全面支持自由手选范围，默写升级打字/纸写双模式并新增薄弱专练，校准热身与薄弱复习次序"
+    "所有用户请更新到 4.2.0，此版本基本为最终版且之后很少进行更新。",
+    "百度网盘分流（提取码1234）：pan.baidu.com/s/1_aXN8BB0ef_FYYsr_e4v1g?pwd=1234 ｜ 夸克网盘：pan.quark.cn/s/84048a190772",
+    "单词/汉字选词选字页全面重做：置顶大搜索框、6状态2行直出、2倍大假名球折叠筛选，看词2区(左详情/右发音)与选词3区(左选练/中详情/右发音)分色高亮",
+    "卡片快刷精简底部冗余并放大三向手势提示；新增全屏终章公告与 Android/iOS 原生直跳手机QQ/TIM加群，前台保持高刷新率体验"
   ],
+  "copyLinks": [
+    {
+      "label": "百度网盘分流（自动填提取码 1234）",
+      "sub": "提取码: 1234",
+      "value": "https://pan.baidu.com/s/1_aXN8BB0ef_FYYsr_e4v1g?pwd=1234",
+      "openUrl": "https://pan.baidu.com/s/1_aXN8BB0ef_FYYsr_e4v1g?pwd=1234"
+    },
+    {
+      "label": "夸克网盘分流",
+      "sub": "一键直达高速下载",
+      "value": "https://pan.quark.cn/s/84048a190772",
+      "openUrl": "https://pan.quark.cn/s/84048a190772"
+    }
+  ],
+  "notices": [],
   "assets": {
     "apk": {
-      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.1.8/NihongoMage-4.1.8-release.apk",
-      "size": 209866807,
-      "sha256": "383b4e522d1bccf95e61fdd9f19e057e00dc4b59c11109ca62c75e4bd383a1c0"
+      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.0/NihongoMage-4.2.0-release.apk",
+      "size": 210121001,
+      "sha256": "8d64c617e1bea29a319bfd6014ee8acb6036b1dbbdbc1b0bd153f861282aef1f"
     },
     "ipa": {
-      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.1.8/NihongoMage-4.1.8-unsigned.ipa",
-      "size": 297547023,
-      "sha256": "f438e6b762ecb0690a72682c5fc3f81230af2b97dd2fc6b4a84f3a6f01b89ce9"
+      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.0/NihongoMage-4.2.0-unsigned.ipa",
+      "size": 297800293,
+      "sha256": "96d94c6f3b7b32fbc0c7bfa3a67e249de02a14e9b2c5594cc5c596777c7a7c8b"
     }
   },
   "mirrors": [
