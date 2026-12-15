@@ -1727,6 +1727,8 @@
     (function initLiveOdometer() {
       var ENDPOINT = 'https://abacus.jasoncameron.dev/get/nangongyuyou-nm420-u8k3x/opens';
       var POLL_MS = 25000;
+      var CACHE_KEY = 'nm_v420_opens_cache';
+      var FALLBACK_VAL = 14;
       var meter = document.getElementById('heroLiveMeter');
       var card = document.getElementById('liveCounterCard');
       var digitsHost = document.getElementById('liveCounterDigits');
@@ -1736,12 +1738,30 @@
 
       var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       var currentVal = null;
+      var hasLiveVal = false;
       var lastFetchAt = 0;
       var pollTimer = null;
+      var fallbackTimer = null;
       var bumpTimer = null;
       var sheenTimer = null;
       var handAngle = 0;
       var slots = [];
+
+      function readCachedVal() {
+        try {
+          var raw = localStorage.getItem(CACHE_KEY);
+          var n = parseInt(raw, 10);
+          return (isFinite(n) && n > 0) ? n : null;
+        } catch (e) {
+          return null;
+        }
+      }
+
+      function writeCachedVal(val) {
+        try {
+          localStorage.setItem(CACHE_KEY, String(val));
+        } catch (e) {}
+      }
 
       var REEL_TICKS_SVG = '<svg class="vic-reel-ticks" viewBox="0 0 44 60" fill="none" aria-hidden="true">'
         + '<path d="M15 2.0V4.5M22 1.6V5.2M29 2.0V4.5M15 58.0V55.5M22 58.4V54.8M29 58.0V55.5" stroke="currentColor" stroke-width="0.9" stroke-linecap="round"/>'
@@ -1926,19 +1946,31 @@
         if (srEl) srEl.textContent = '日语魔法使 v4.2.2 累积使用人数 ' + nextVal + ' 人';
       }
 
-      function applyValue(val, forceReset) {
+      function applyValue(val, forceReset, isLive) {
         if (typeof val !== 'number' || !isFinite(val) || val <= 0) return;
         val = Math.floor(val);
+        if (isLive) {
+          hasLiveVal = true;
+          clearTimeout(fallbackTimer);
+          writeCachedVal(val);
+        }
         if (forceReset || currentVal === null) {
           currentVal = val;
           renderNumber(val, true);
           return;
         }
-        if (val > currentVal) {
+        if (val > currentVal || (isLive && !hasLiveVal && val !== currentVal)) {
+          var shrink = String(val).length < slots.length;
           currentVal = val;
-          renderNumber(val, false);
-          tickClockHand();
+          renderNumber(val, shrink);
+          if (!shrink) tickClockHand();
         }
+      }
+
+      function showFallbackIfNeeded() {
+        if (currentVal !== null) return;
+        var cached = readCachedVal();
+        applyValue(cached || FALLBACK_VAL, false, false);
       }
 
       function pollOnce(retryLeft) {
@@ -1948,11 +1980,29 @@
         fetch(ENDPOINT, { mode: 'cors', credentials: 'omit', cache: 'no-store', signal: ctrl ? ctrl.signal : undefined })
           .then(function (r) { clearTimeout(tm); return r.ok ? r.json() : null; })
           .then(function (data) {
-            if (data && typeof data.value === 'number') applyValue(data.value, false);
+            if (data && typeof data.value === 'number' && data.value > 0) {
+              var wasFallback = !hasLiveVal;
+              var val = Math.floor(data.value);
+              hasLiveVal = true;
+              clearTimeout(fallbackTimer);
+              writeCachedVal(val);
+              if (currentVal === null) {
+                currentVal = val;
+                renderNumber(val, true);
+              } else if (val > currentVal || (wasFallback && val !== currentVal)) {
+                var shrink = String(val).length < slots.length;
+                currentVal = val;
+                renderNumber(val, shrink);
+                if (!shrink) tickClockHand();
+              }
+            } else {
+              showFallbackIfNeeded();
+            }
           })
           .catch(function () {
             clearTimeout(tm);
-            if (retryLeft > 0 && currentVal === null) {
+            showFallbackIfNeeded();
+            if (retryLeft > 0 && !hasLiveVal) {
               setTimeout(function () { pollOnce(retryLeft - 1); }, 3200);
             }
           });
@@ -1970,6 +2020,12 @@
       });
 
       setTimeout(function () {
+        var cached = readCachedVal();
+        if (cached) {
+          applyValue(cached, false, false);
+        } else {
+          fallbackTimer = setTimeout(showFallbackIfNeeded, 2200);
+        }
         pollOnce(1);
         startPolling();
       }, 80);
