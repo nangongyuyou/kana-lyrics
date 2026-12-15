@@ -1,13 +1,13 @@
 {
-  "version": "4.2.0",
-  "tag_name": "v4.2.0",
-  "build": 154,
-  "hero": "所有用户请更新到 4.2.0，此版本基本为最终版且之后很少进行更新。",
+  "version": "4.2.1",
+  "tag_name": "v4.2.1",
+  "build": 155,
+  "hero": "推荐升级至 v4.2.1：彻底修好单词打字判分，新增五十音表水墨画圈与新版假名详情页，公告页直接支持更新。",
   "notes": [
-    "所有用户请更新到 4.2.0，此版本基本为最终版且之后很少进行更新。",
-    "百度网盘分流（提取码1234）：pan.baidu.com/s/1_aXN8BB0ef_FYYsr_e4v1g?pwd=1234 ｜ 夸克网盘：pan.quark.cn/s/84048a190772",
-    "单词/汉字选词选字页全面重做：置顶大搜索框、6状态2行直出、2倍大假名球折叠筛选，看词2区(左详情/右发音)与选词3区(左选练/中详情/右发音)分色高亮",
-    "卡片快刷精简底部冗余并放大三向手势提示；新增全屏终章公告与 Android/iOS 原生直跳手机QQ/TIM加群，前台保持高刷新率体验"
+    "单词打字判分修好了：听音和看中文写日文，输正确汉字或假名都直接算对，打简体也能认出并提醒标准写法；日译中自己判，所有日文输入全由系统自动判。",
+    "五十音表新增水墨画圈：薄弱的平/片假名会自动画上水墨圈标出，右上角点「画圈」随时开关。",
+    "假名详情页与选词卡片重做：大号平片对比卡加一键带写，常用词和课本原声例词点卡片就能听发音。",
+    "软件公告与更新合二为一：公告页内置一键更新、顶部加群与百度/夸克网盘直链，启动顺序不再互相打架。"
   ],
   "copyLinks": [
     {
@@ -26,14 +26,14 @@
   "notices": [],
   "assets": {
     "apk": {
-      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.0/NihongoMage-4.2.0-release.apk",
-      "size": 210121001,
-      "sha256": "8d64c617e1bea29a319bfd6014ee8acb6036b1dbbdbc1b0bd153f861282aef1f"
+      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.1/NihongoMage-4.2.1-release.apk",
+      "size": 210297577,
+      "sha256": "a80f71da42f70f33c8c4f3c106a76987e1dbab61df44d9a880ddf53dd057707a"
     },
     "ipa": {
-      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.0/NihongoMage-4.2.0-unsigned.ipa",
-      "size": 297800293,
-      "sha256": "96d94c6f3b7b32fbc0c7bfa3a67e249de02a14e9b2c5594cc5c596777c7a7c8b"
+      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.1/NihongoMage-4.2.1-unsigned.ipa",
+      "size": 297979139,
+      "sha256": "914ad2714d51a1533be3cc6351813979a758ef7ff6002dc0068a2f348932bf2a"
     }
   },
   "mirrors": [
