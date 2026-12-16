@@ -1,14 +1,13 @@
 {
-  "version": "4.2.4",
-  "tag_name": "v4.2.4",
-  "build": 158,
+  "version": "4.2.5",
+  "tag_name": "v4.2.5",
+  "build": 159,
   "hero": "优化如下，推荐更新。",
   "notes": [
-    "手写默写实时同步：每写完一笔上方小格同步显示，切换格位重画不再裁切或错位。",
-    "同色顺滑折叠交互：五十音、单词、汉字下三角改为原位同色折叠，三色高亮更鲜亮统一。",
-    "单词批量自选 & 一步作答：自选词页顶栏新增「批量自选 / 批量全课」互不干扰；看字选音点一下直接作答。",
-    "分平/片定级测试 & 图标放大：首次定级分开测平假名与片假名并加「不会」按钮；App 图标卡片与挂件放大。",
-    "修复 iOS 触控双触发：修复部分 iOS 设备点一下假名出两个、点检查直接跳下一题的问题。"
+    "长音与促音自动预填跳过：假名拼填与纯假名单词默写中，长音「ー」与促音「っ / ッ」由系统直接给出并自动跳过，专注拼写假名本体。",
+    "字块池去重与同书体隔离：消除双长音/叠字重复字块按钮，清理平假名题混入「ー」的问题，补齐单词与汉字拼读同书体干扰项。",
+    "清理撞车词与打字精准判分：过滤 14 个平假名带「ー」及单假名撞车词；打字默写只错符号不再误扣写对假名的熟练度。",
+    "核对页统一显示「已给出」：拼填与手写核对页的预填格样式统一，看答案页不再夹杂绿色答对卡片。"
   ],
   "copyLinks": [
     {
@@ -27,14 +26,14 @@
   "notices": [],
   "assets": {
     "apk": {
-      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.4/NihongoMage-4.2.4-release.apk",
+      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.5/NihongoMage-4.2.5-release.apk",
       "size": 210596747,
-      "sha256": "4b2fdc648d5aa8cfe115a5ae61d7ffc62d992db5d50b5c3e26c304250410db76"
+      "sha256": "48f27259c1c5f39dc8522de03bf336cfdf154971faa2f7a059de3f997430dad1"
     },
     "ipa": {
-      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.4/NihongoMage-4.2.4-unsigned.ipa",
-      "size": 299118885,
-      "sha256": "93c68fbd9e3aab69a6165e7633419796d45109287f132ffaad63018efa346011"
+      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.5/NihongoMage-4.2.5-unsigned.ipa",
+      "size": 299120060,
+      "sha256": "8d24ca8c39f35c6d710ed204107cdcdb8d6c34af9a171b9c27ad08628cb80834"
     }
   },
   "mirrors": [
