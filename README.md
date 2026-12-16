@@ -149,7 +149,7 @@
 
 ## 下载安装 · v4.2.5 (Build 159 · 假名拼填与默写精修版)
 
-> **v4.2.5 优化如下，推荐更新：** 手写默写实时同步、同色顺滑折叠交互、单词批量自选顶栏、分平/片定级测试、放大版 App 图标，并修复部分 iOS 设备触控双触发与点检查跳下一题的问题。
+> **v4.2.5 优化如下，推荐更新：** 假名拼填与纯假名单词默写自动预填并跳过长音（`ー`）与促音（`っ/ッ`）、假名字块池严格去重、过滤 14 个同音冲突短词、修正输入默写判分，并修复应用内更新弹窗稳定性问题。
 > **推荐直接打开官网介绍与测速下载页：👉 [https://nangongyuyou.github.io/kana-lyrics/](https://nangongyuyou.github.io/kana-lyrics/)**
 > 内置 **12 条精选实测线路**，同时实测**真实下载速度（MB/s）与连接延迟（ms）**，自动切到实测下载最快的节点，也可点 **「⚡ 手动测速（速度 + 延迟）」** 随时复测并自由切换。
 > **国内网盘分流**：[百度网盘（提取码 1234）](https://pan.baidu.com/s/1_aXN8BB0ef_FYYsr_e4v1g?pwd=1234) ｜ [夸克网盘](https://pan.quark.cn/s/84048a190772)
@@ -171,8 +171,8 @@
 - **Android 7.0+**：直接覆盖安装正式签名 APK，100% 保留全部学习记录与记忆曲线。
 - **iOS**：未签名 IPA 与 Android 同日同步，支持 **TrollStore（巨魔）** 永久安装，或 **SideStore / AltStore / Sideloadly / 轻松签** 自签安装。
 - **SHA-256 校验**：
-  - `NihongoMage-4.2.5-release.apk`：`c9c2030745648fbb0c73f7ffa94c15e00a7c7612ce31c75b4cf3560a13e06bed`
-  - `NihongoMage-4.2.5-unsigned.ipa`：`46bf575870dcbb95fe58577f1c6a2f232110958f8c29c16a1f067706ec61f785`
+  - `NihongoMage-4.2.5-release.apk`：`ec20d2cf7a4c7944d461220bb3a3007986fb988e89a5e37f9f4483e6593245a1`
+  - `NihongoMage-4.2.5-unsigned.ipa`：`3314343c5056e145d2cf0b42fb7d1cbe174c8b6949b2c28ca1f66968c3cd4689`
 
 ---
 
