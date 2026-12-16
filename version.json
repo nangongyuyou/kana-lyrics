@@ -28,12 +28,12 @@
     "apk": {
       "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.5/NihongoMage-4.2.5-release.apk",
       "size": 210596747,
-      "sha256": "48f27259c1c5f39dc8522de03bf336cfdf154971faa2f7a059de3f997430dad1"
+      "sha256": "ec20d2cf7a4c7944d461220bb3a3007986fb988e89a5e37f9f4483e6593245a1"
     },
     "ipa": {
       "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.5/NihongoMage-4.2.5-unsigned.ipa",
-      "size": 299120060,
-      "sha256": "8d24ca8c39f35c6d710ed204107cdcdb8d6c34af9a171b9c27ad08628cb80834"
+      "size": 299120100,
+      "sha256": "3314343c5056e145d2cf0b42fb7d1cbe174c8b6949b2c28ca1f66968c3cd4689"
     }
   },
   "mirrors": [
