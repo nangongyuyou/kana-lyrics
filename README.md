@@ -23,10 +23,10 @@
 
 ---
 
-### v4.2.5 前后对比一览
+### v4.2.5 假名拼填与默写实拍一览
 
 <p align="center">
-  <img src="screenshots/v424-before-after.png" width="720" alt="日语魔法使 v4.2.5 图标与首页同色折叠交互前后对比" />
+  <img src="screenshots/v425-kana-preview.png" width="100%" alt="日语魔法使 v4.2.5 假名拼填与纯假名单词默写实拍：长音与促音自动预填跳过、字块池去重、核对页统一显示已给出" />
 </p>
 
 ### 新版界面实拍
