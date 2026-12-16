@@ -6,24 +6,30 @@
 
 **定制角色美术 × 手机单手大拇指交互 × 多层特调 FSRS-5 假名一键动态训练 × 双词书离线手账**
 
-`v4.2.3 (Build 157 · 五十音与汉字精修版)` · Android & iOS 全离线直装 · 零登录 · 零广告
+`v4.2.4 (Build 158 · 交互与视觉精修版)` · Android & iOS 全离线直装 · 零登录 · 零广告
 
-> **练习五十音和汉字的推荐更新，练习单词的可不更新。** 修复五十音听串/拼填混池 bug，开放清+浊混合默写，重做汉字详卡按读音大 Tab 例词（左详卡右发声），新增单词自选批量整课勾选。
+> **优化如下，可以不更新。** 手写默写每笔实时同步不裁切、首页/单词/汉字下三角升级为同色一体化顺滑折叠、新增单词「批量自选 / 批量全课」顶栏管理、看字选音一步作答、首次定级分平/片独立测试并新增「不会」按钮、App 图标主体放大。
 
-[![官网与镜像测速](https://img.shields.io/badge/%E5%AE%98%E7%BD%91%E4%B8%8E%E9%95%9C%E5%83%8F%E6%B5%8B%E9%80%9F-v4.2.3-DE5D3C?style=for-the-badge)](https://nangongyuyou.github.io/kana-lyrics/)
-[![Android APK](https://img.shields.io/badge/Android_APK-200.7_MB-247B6A?style=for-the-badge)](https://gh-proxy.com/https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.3/NihongoMage-4.2.3-release.apk)
-[![iOS IPA](https://img.shields.io/badge/iOS_IPA-284.3_MB-2E5A88?style=for-the-badge)](https://gh-proxy.com/https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.3/NihongoMage-4.2.3-unsigned.ipa)
+[![官网与镜像测速](https://img.shields.io/badge/%E5%AE%98%E7%BD%91%E4%B8%8E%E9%95%9C%E5%83%8F%E6%B5%8B%E9%80%9F-v4.2.4-DE5D3C?style=for-the-badge)](https://nangongyuyou.github.io/kana-lyrics/)
+[![Android APK](https://img.shields.io/badge/Android_APK-200.8_MB-247B6A?style=for-the-badge)](https://gh-proxy.com/https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.4/NihongoMage-4.2.4-release.apk)
+[![iOS IPA](https://img.shields.io/badge/iOS_IPA-285.3_MB-2E5A88?style=for-the-badge)](https://gh-proxy.com/https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.4/NihongoMage-4.2.4-unsigned.ipa)
 [![QQ 交流群](https://img.shields.io/badge/QQ_%E4%BA%A4%E6%B5%81%E7%BE%A4-231071190-555555?style=for-the-badge)](https://qm.qq.com/cgi-bin/qm/qr?_wv=1027&k=sKP5xRbFa8Vabqyzh5Vinwp6Oa30SdL3&authKey=bkZi51mqxj5ga%2FE2S%2FklSCovzVOF0y9peEf0hz1rr44z7qv4eVXsfLDPjTS3HEau&noverify=0&group_code=231071190)
 
 <br/>
 
-<img src="screenshots/v418-hero-banner.png" width="100%" alt="日语魔法使 v4.2.3 核心画面总览：惠惠8帧像素开屏、双流体水箱单手一键开始刷、全新三区选词卡片、极简角色定制快刷卡框" />
+<img src="screenshots/v418-hero-banner.png" width="100%" alt="日语魔法使 v4.2.4 核心画面总览：惠惠8帧像素开屏、双流体水箱单手一键开始刷、全新三区选词卡片、极简角色定制快刷卡框" />
 
 </div>
 
 ---
 
-### v4.2.3 新版界面实拍
+### v4.2.4 前后对比一览
+
+<p align="center">
+  <img src="screenshots/v424-before-after.png" width="720" alt="日语魔法使 v4.2.4 图标与首页同色折叠交互前后对比" />
+</p>
+
+### 新版界面实拍
 
 <table>
   <tr>
@@ -52,7 +58,7 @@
 
 整套界面按手机单手握持重新排过版，不是套个通用背词壳子糊弄过去：
 
-- **两套手绘角色主题与 8 帧像素开屏**：内建「惠惠 & 逗之助」与「久远寺有珠 & 知更鸟」两套完整视觉，开屏直接亮出假名进度、单词量、学习天数与累计完成题目数；快刷卡片同步配备角色专属边框，**v4.2.3 进一步去掉底部冗余条、放大并上移 `← 不会 / ↑ 吃力 / 熟悉 →` 三向提示**。
+- **两套手绘角色主题与 8 帧像素开屏**：内建「惠惠 & 逗之助」与「久远寺有珠 & 知更鸟」两套完整视觉，开屏直接亮出假名进度、单词量、学习天数与累计完成题目数；快刷卡片同步配备角色专属边框，**v4.2.4 进一步去掉底部冗余条、放大并上移 `← 不会 / ↑ 吃力 / 熟悉 →` 三向提示**。
 - **高频按钮全沉底在大拇指热区**：「▶ 开始刷」「忘了，直接强化记忆」「练好了，下一题」「重播」全部放大压在屏幕下半区；听音选字与平片互转全部是防误触大圆角方格，地铁单手扶杆也能顺畅刷完。
 - **和纸低反光 + 深色护眼双套配色**：白天暖米和纸加手账圆点，晚上切深色护眼模式，字体粗细和对比度单独校过。
 
@@ -101,15 +107,15 @@
 
 ---
 
-## 核心三 · 其次是单词与选词页面（v4.2.3 全新三区卡片重构）
+## 核心三 · 其次是单词与选词页面（v4.2.4 全新三区卡片重构）
 
 假名练稳了，切到「单词」页直接顺着学，不用自己折腾词库包和发音源：
 
 <div align="center">
-  <img src="screenshots/v418-vocab-banner.png" width="100%" alt="日语魔法使 v4.2.3 全新三区选词卡片、有珠极简翻面、五部词典默认展开、汉字三区选字" />
+  <img src="screenshots/v418-vocab-banner.png" width="100%" alt="日语魔法使 v4.2.4 全新三区选词卡片、有珠极简翻面、五部词典默认展开、汉字三区选字" />
 </div>
 
-- **v4.2.3 选词 / 选字页全面重做**：置顶大搜索框、6 项状态 2 行直出、2 倍大首假名球（一行 + 右侧下三角折叠）与 2 行高频词操作；**看词 / 看字页采用「左详情 / 右发音」2 区卡片，选词 / 选字页采用「左选练 / 中详情 / 右发音」3 区分色高亮卡片**，大词库滑动流畅不跳滚动条。
+- **v4.2.4 选词 / 选字页全面重做**：置顶大搜索框、6 项状态 2 行直出、2 倍大首假名球（一行 + 右侧下三角折叠）与 2 行高频词操作；**看词 / 看字页采用「左详情 / 右发音」2 区卡片，选词 / 选字页采用「左选练 / 中详情 / 右发音」3 区分色高亮卡片**，大词库滑动流畅不跳滚动条。
 - **19,771 词双教材内置**：完整收录《新版标准日本语》初级至高级 **104 课（9,117 词）** +《红宝书》N5–N1 **144 课（10,654 词）**，配 **34,527 条离线语音** 与 **179 张手绘记忆插画**。
 - **二次轻点直达五部词典**：快刷卡片点一下翻面、再点一下进词典页；《大辞泉二版》《大辞林四版》《明鏡三版》《小学馆日中》《MOJi辞书》按来源分块，**进页默认全展开**。
 - **薄弱词专练 & 打字 / 纸写默写**：默写下拉第一行勾选「薄弱词专练」，专捞老忘的词回头补；快刷与默写自动穿插新词和到期复习，不卡题。
@@ -141,32 +147,32 @@
 
 ---
 
-## 下载安装 · v4.2.3 (Build 157 · 终章精修版)
+## 下载安装 · v4.2.4 (Build 158 · 交互与视觉精修版)
 
-> **推荐升级至 v4.2.3：汉字详卡全面重做（大号单手听音、关联词默认展开、全卡片点听），16 个易混假名升级真人发音，修复手机端水墨画圈。**
+> **v4.2.4 优化如下，可以不更新：** 手写默写实时同步、同色顺滑折叠交互、单词批量自选顶栏、分平/片定级测试与放大版 App 图标。
 > **推荐直接打开官网介绍与测速下载页：👉 [https://nangongyuyou.github.io/kana-lyrics/](https://nangongyuyou.github.io/kana-lyrics/)**
 > 内置 **12 条精选实测线路**，同时实测**真实下载速度（MB/s）与连接延迟（ms）**，自动切到实测下载最快的节点，也可点 **「⚡ 手动测速（速度 + 延迟）」** 随时复测并自由切换。
 > **国内网盘分流**：[百度网盘（提取码 1234）](https://pan.baidu.com/s/1_aXN8BB0ef_FYYsr_e4v1g?pwd=1234) ｜ [夸克网盘](https://pan.quark.cn/s/84048a190772)
 
 ### 精选高速直链（按实测下载速度优先排序）
 
-| 加速线路 | 区域 / 类型 | Android APK (`200.6 MB`) | iOS IPA (`284.2 MB`) |
+| 加速线路 | 区域 / 类型 | Android APK (`200.8 MB`) | iOS IPA (`285.3 MB`) |
 | :--- | :--- | :--- | :--- |
-| **`gh-proxy.com`** | 官方主站 | [下载 APK](https://gh-proxy.com/https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.3/NihongoMage-4.2.3-release.apk) | [下载 IPA](https://gh-proxy.com/https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.3/NihongoMage-4.2.3-unsigned.ipa) |
-| **`gh-proxy.org`** | 边缘加速 | [下载 APK](https://gh-proxy.org/https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.3/NihongoMage-4.2.3-release.apk) | [下载 IPA](https://gh-proxy.org/https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.3/NihongoMage-4.2.3-unsigned.ipa) |
-| **`ghfast.top`** | 大陆优选 | [下载 APK](https://ghfast.top/https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.3/NihongoMage-4.2.3-release.apk) | [下载 IPA](https://ghfast.top/https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.3/NihongoMage-4.2.3-unsigned.ipa) |
-| **`ghfile.geekertao.top`** | 大文件专线 | [下载 APK](https://ghfile.geekertao.top/https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.3/NihongoMage-4.2.3-release.apk) | [下载 IPA](https://ghfile.geekertao.top/https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.3/NihongoMage-4.2.3-unsigned.ipa) |
-| **`gh.dpik.top`** | 大陆镜像 | [下载 APK](https://gh.dpik.top/https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.3/NihongoMage-4.2.3-release.apk) | [下载 IPA](https://gh.dpik.top/https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.3/NihongoMage-4.2.3-unsigned.ipa) |
-| **`v6.gh-proxy.org`** | 双栈高速 | [下载 APK](https://v6.gh-proxy.org/https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.3/NihongoMage-4.2.3-release.apk) | [下载 IPA](https://v6.gh-proxy.org/https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.3/NihongoMage-4.2.3-unsigned.ipa) |
-| **GitHub 官方直连** | 海外 / 代理 | [下载 APK](https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.3/NihongoMage-4.2.3-release.apk) | [下载 IPA](https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.3/NihongoMage-4.2.3-unsigned.ipa) |
+| **`gh-proxy.com`** | 官方主站 | [下载 APK](https://gh-proxy.com/https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.4/NihongoMage-4.2.4-release.apk) | [下载 IPA](https://gh-proxy.com/https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.4/NihongoMage-4.2.4-unsigned.ipa) |
+| **`gh-proxy.org`** | 边缘加速 | [下载 APK](https://gh-proxy.org/https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.4/NihongoMage-4.2.4-release.apk) | [下载 IPA](https://gh-proxy.org/https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.4/NihongoMage-4.2.4-unsigned.ipa) |
+| **`ghfast.top`** | 大陆优选 | [下载 APK](https://ghfast.top/https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.4/NihongoMage-4.2.4-release.apk) | [下载 IPA](https://ghfast.top/https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.4/NihongoMage-4.2.4-unsigned.ipa) |
+| **`ghfile.geekertao.top`** | 大文件专线 | [下载 APK](https://ghfile.geekertao.top/https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.4/NihongoMage-4.2.4-release.apk) | [下载 IPA](https://ghfile.geekertao.top/https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.4/NihongoMage-4.2.4-unsigned.ipa) |
+| **`gh.dpik.top`** | 大陆镜像 | [下载 APK](https://gh.dpik.top/https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.4/NihongoMage-4.2.4-release.apk) | [下载 IPA](https://gh.dpik.top/https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.4/NihongoMage-4.2.4-unsigned.ipa) |
+| **`v6.gh-proxy.org`** | 双栈高速 | [下载 APK](https://v6.gh-proxy.org/https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.4/NihongoMage-4.2.4-release.apk) | [下载 IPA](https://v6.gh-proxy.org/https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.4/NihongoMage-4.2.4-unsigned.ipa) |
+| **GitHub 官方直连** | 海外 / 代理 | [下载 APK](https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.4/NihongoMage-4.2.4-release.apk) | [下载 IPA](https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.4/NihongoMage-4.2.4-unsigned.ipa) |
 
 > 更多精选节点（`gh.nxnow.top`、`githubproxy.cc`、`gh.idayer.com`、`gh.qninq.cn`、`ghproxy.vip`）见 [官网测速下载页](https://nangongyuyou.github.io/kana-lyrics/)。
 
 - **Android 7.0+**：直接覆盖安装正式签名 APK，100% 保留全部学习记录与记忆曲线。
 - **iOS**：未签名 IPA 与 Android 同日同步，支持 **TrollStore（巨魔）** 永久安装，或 **SideStore / AltStore / Sideloadly / 轻松签** 自签安装。
 - **SHA-256 校验**：
-  - `NihongoMage-4.2.3-release.apk`：`0bdcc5f38789b73e8338ad4916825e5e29e60a9b089b27617faf09bd90b4134b`
-  - `NihongoMage-4.2.3-unsigned.ipa`：`812471342fa601aa8204fd8eabbd7c691ba62edbcea7b3af2baab7ef44f3ec80`
+  - `NihongoMage-4.2.4-release.apk`：`9115b97d0c1b9233abba45d577ebd14dae6e4113b4f9e778eec7f0250f4d5a8c`
+  - `NihongoMage-4.2.4-unsigned.ipa`：`823012d917e2981e2a771daa0f807d71e59e627fab7f97ae306850bdd5dfad97`
 
 ---
 
