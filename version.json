@@ -1,14 +1,14 @@
 {
-  "version": "4.2.3",
-  "tag_name": "v4.2.3",
-  "build": 157,
-  "hero": "练习五十音和汉字的推荐更新，练习单词的可不更新",
+  "version": "4.2.4",
+  "tag_name": "v4.2.4",
+  "build": 158,
+  "hero": "优化如下，推荐更新。",
   "notes": [
-    "抱歉打扰各位正常使用软件了，本次修复了一个五十音恶性 bug 并优化前端交互：",
-    "五十音听串与拼填修复：清+浊混考，拗音独立，外来音独立 4×4 铺满大字；不再混出未学或跨类假名。",
-    "浊音默写开放：开始刷与假名默写支持清+浊混合默写。",
-    "汉字详卡例词重做：按读音大按钮切换，左点看详卡、右点听发音，底部补充词点按直听。",
-    "单词交互精简：自选页新增「批量选择」整课勾选，核对页卡片去掉多余小喇叭。"
+    "手写默写实时同步：每写完一笔上方小格同步显示，切换格位重画不再裁切或错位。",
+    "同色顺滑折叠交互：五十音、单词、汉字下三角改为原位同色折叠，三色高亮更鲜亮统一。",
+    "单词批量自选 & 一步作答：自选词页顶栏新增「批量自选 / 批量全课」互不干扰；看字选音点一下直接作答。",
+    "分平/片定级测试 & 图标放大：首次定级分开测平假名与片假名并加「不会」按钮；App 图标卡片与挂件放大。",
+    "修复 iOS 触控双触发：修复部分 iOS 设备点一下假名出两个、点检查直接跳下一题的问题。"
   ],
   "copyLinks": [
     {
@@ -27,14 +27,14 @@
   "notices": [],
   "assets": {
     "apk": {
-      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.3/NihongoMage-4.2.3-release.apk",
-      "size": 210416442,
-      "sha256": "f2fdbbbbbf439b48ffd327240dbcf4bed34d04ea2ef2dfd94ebeb396f32f45f1"
+      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.4/NihongoMage-4.2.4-release.apk",
+      "size": 210596747,
+      "sha256": "4b2fdc648d5aa8cfe115a5ae61d7ffc62d992db5d50b5c3e26c304250410db76"
     },
     "ipa": {
-      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.3/NihongoMage-4.2.3-unsigned.ipa",
-      "size": 298141985,
-      "sha256": "116f8dac2ad407d328d402672d082e844664f43513a2ed2ffeba2c8eb77eabea"
+      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.4/NihongoMage-4.2.4-unsigned.ipa",
+      "size": 299118885,
+      "sha256": "93c68fbd9e3aab69a6165e7633419796d45109287f132ffaad63018efa346011"
     }
   },
   "mirrors": [
