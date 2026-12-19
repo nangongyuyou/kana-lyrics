@@ -1,12 +1,12 @@
 {
-  "version": "4.2.6",
-  "tag_name": "v4.2.6",
-  "build": 160,
+  "version": "4.2.7",
+  "tag_name": "v4.2.7",
+  "build": 161,
   "hero": "推荐更新",
   "notes": [
+    "砍掉「单词默写」强制弹出的「新词速认」拦截：新词进默写直接出题，一次写对直接算独立回忆过关，不会再点看答案学习。",
     "单词 FSRS 4 堆聚焦调度引擎重构：不会 3~5 题强回炉、吃力 6~10 题回炉，点熟悉立刻毕业进长期复习区，刷完无缝无限巩固。",
-    "假名 4 选项卡片字体放大至 2 倍；听一串点出来与听音找字新增顶部全局「罗马音 开/关」开关（默认开启）并清理多余 emoji。",
-    "修复拗音/外来音强化记忆大字裁切并放大描红小卡；听音默写消歧括号去剧透；优化卡片快刷松手丝滑物理过渡。"
+    "假名 4 选项卡片字体放大至 2 倍；顶部全局「罗马音 开/关」开关默认开启；拗音描红放大不裁切；听音默写消歧去剧透。"
   ],
   "copyLinks": [
     {
@@ -25,14 +25,14 @@
   "notices": [],
   "assets": {
     "apk": {
-      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.6/NihongoMage-4.2.6-release.apk",
+      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.7/NihongoMage-4.2.7-release.apk",
       "size": 210772956,
-      "sha256": "20a7d85e51d26fce04b8a571e9be0457456b2b2f203ad9994f961b6e686bfe75"
+      "sha256": "073d3cd88f4803c473d18c2c43fc1897a2137f650df3072e27de2c83af38fbd2"
     },
     "ipa": {
-      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.6/NihongoMage-4.2.6-unsigned.ipa",
-      "size": 299295235,
-      "sha256": "21c84ed52a0ccdc76537578ed33d9c97072641a62a1823ee6f52129461730353"
+      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.7/NihongoMage-4.2.7-unsigned.ipa",
+      "size": 299295028,
+      "sha256": "8411e7e46196de0b11cde76a9457969137a41c83b8339a9c3174f3e2d05ca28d"
     }
   },
   "mirrors": [
