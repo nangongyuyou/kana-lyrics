@@ -1,13 +1,12 @@
 {
-  "version": "4.2.5",
-  "tag_name": "v4.2.5",
-  "build": 159,
-  "hero": "优化如下，推荐更新。",
+  "version": "4.2.6",
+  "tag_name": "v4.2.6",
+  "build": 160,
+  "hero": "推荐更新",
   "notes": [
-    "长音与促音自动预填跳过：假名拼填与纯假名单词默写中，长音「ー」与促音「っ / ッ」由系统直接给出并自动跳过，专注拼写假名本体。",
-    "字块池去重与同书体隔离：消除双长音/叠字重复字块按钮，清理平假名题混入「ー」的问题，补齐单词与汉字拼读同书体干扰项。",
-    "清理撞车词与打字精准判分：过滤 14 个平假名带「ー」及单假名撞车词；打字默写只错符号不再误扣写对假名的熟练度。",
-    "核对页统一显示「已给出」：拼填与手写核对页的预填格样式统一，看答案页不再夹杂绿色答对卡片。"
+    "单词 FSRS 4 堆聚焦调度引擎重构：不会 3~5 题强回炉、吃力 6~10 题回炉，点熟悉立刻毕业进长期复习区，刷完无缝无限巩固。",
+    "假名 4 选项卡片字体放大至 2 倍；听一串点出来与听音找字新增顶部全局「罗马音 开/关」开关（默认开启）并清理多余 emoji。",
+    "修复拗音/外来音强化记忆大字裁切并放大描红小卡；听音默写消歧括号去剧透；优化卡片快刷松手丝滑物理过渡。"
   ],
   "copyLinks": [
     {
@@ -26,14 +25,14 @@
   "notices": [],
   "assets": {
     "apk": {
-      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.5/NihongoMage-4.2.5-release.apk",
-      "size": 210596747,
-      "sha256": "ec20d2cf7a4c7944d461220bb3a3007986fb988e89a5e37f9f4483e6593245a1"
+      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.6/NihongoMage-4.2.6-release.apk",
+      "size": 210772956,
+      "sha256": "20a7d85e51d26fce04b8a571e9be0457456b2b2f203ad9994f961b6e686bfe75"
     },
     "ipa": {
-      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.5/NihongoMage-4.2.5-unsigned.ipa",
-      "size": 299120100,
-      "sha256": "3314343c5056e145d2cf0b42fb7d1cbe174c8b6949b2c28ca1f66968c3cd4689"
+      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.6/NihongoMage-4.2.6-unsigned.ipa",
+      "size": 299295235,
+      "sha256": "21c84ed52a0ccdc76537578ed33d9c97072641a62a1823ee6f52129461730353"
     }
   },
   "mirrors": [
