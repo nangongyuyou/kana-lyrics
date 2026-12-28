@@ -1,9 +1,14 @@
 {
-  "version": "4.2.8",
-  "tag_name": "v4.2.8",
-  "build": 162,
-  "hero": "用单词的建议更新，只用假名的不需要更新：修复了单词的熟练度判定bug。用单词功能的一定要更新，不要用4.2.7。",
-  "notes": [],
+  "version": "4.3.0",
+  "tag_name": "v4.3.0",
+  "build": 163,
+  "hero": "强烈推荐所有背单词的用户更新！本次为单词模块大版本升级，底层记忆曲线全面迈入 FSRS-6（21 参数），并彻底打通全局自动复习、打字/纸写互通与逐个假名提示。",
+  "notes": [
+    "单词记忆引擎升级至标准 FSRS-6（21 参数 + 官方同日公式 + 难度回调），与假名校准彻底隔离",
+    "新增「全局自动复习」默认开关（换新课自动复习所有旧课到期词），关闭时走更顺畅的普通模式刷课节奏",
+    "打字默写与纸写默写无损合并为统一熟练度，快刷与默写均支持薄弱词专练",
+    "首假名提示升级为「逐个假名提示」，纸写页面左提示右换题，同步清理旧版僵尸词并支持重置"
+  ],
   "copyLinks": [
     {
       "label": "百度网盘分流（自动填提取码 1234）",
@@ -21,14 +26,14 @@
   "notices": [],
   "assets": {
     "apk": {
-      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.8/NihongoMage-4.2.8-release.apk",
-      "size": 210772956,
-      "sha256": "fd31ef391494de087feab4f3789c6b855ed0f33b804eb26e5ebf3949e17ad58a"
+      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.3.0/NihongoMage-4.3.0-release.apk",
+      "size": 210777052,
+      "sha256": "205b823430eb78a9f7f4a63f3443875a7584ce45700c5bcf23956c3a9fb92177"
     },
     "ipa": {
-      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.2.8/NihongoMage-4.2.8-unsigned.ipa",
-      "size": 299295139,
-      "sha256": "79b5478f0030c9012338889d1a91348c5e055cd17b1656f30541305507d923ff"
+      "url": "https://github.com/nangongyuyou/kana-lyrics/releases/download/v4.3.0/NihongoMage-4.3.0-unsigned.ipa",
+      "size": 299298952,
+      "sha256": "be8b49a627f0b54f37a6c0d3bba1699fd3579730d06e05370209b441535612b9"
     }
   },
   "mirrors": [
